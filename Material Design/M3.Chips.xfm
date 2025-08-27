@@ -1,0 +1,24 @@
+object FrameChips: TFrameChips
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 320.000000000000000000
+  Size.Height = 32.000000000000000000
+  Constraints.MinHeight = 32.000000000000000000
+  Constraints.MaxHeight = 32.000000000000000000
+  Height = 32.000000000000000000
+  Width = 320.000000000000000000
+  SavedSizeWidth = 320s
+  SavedSizeHeight = 32s
+  object sbChips: TfgHorizontalScrollBox
+    Padding.Left = 8.000000000000000000
+    Padding.Right = 8.000000000000000000
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    RelativePosition.Left = 136.000000000000000000
+    RelativePosition.Top = -8.000000000000000000
+    Size.Width = 320.000000000000000000
+    Size.Height = 32.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+  end
+end

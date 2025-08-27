@@ -1,0 +1,136 @@
+inherited DialogMatrixSize: TDialogMatrixSize
+  OnTap = fgFormTap
+  SavedSizeWidth = 424s
+  SavedSizeHeight = 697s
+  inherited fgCardPanel1: TfgCardPanel
+    Position.Y = 156.000000000000000000
+    Size.Height = 385.000000000000000000
+    SavedSizeWidth = 324s
+    SavedSizeHeight = 385s
+    inherited imgIcon: TfgImage
+      ImageName = 'Settings\Direction'
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    inherited lTitle: TfgLabel
+      Text = 'Matrix size'
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 32s
+      ColorDefaultName = 'Theme Dark\Text\Text'
+    end
+    inherited fgLine1: TfgLine
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 1s
+      StrokeColorDefaultName = 'Theme Dark/'
+      FillColorDefaultName = 'Theme Dark/'
+    end
+    inherited lContent: TfgLayout
+      Size.Height = 181.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+      object fgLayout2: TfgLayout
+        AlignmentChildren.Direction = Column
+        Alignment.FlexGrow = 1.000000000000000000
+        PositionMode = Relative
+        RelativePosition.Left = 8.000000000000000000
+        RelativePosition.Top = 8.000000000000000000
+        Size.Width = 138.000000000000000000
+        Size.Height = 181.000000000000000000
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+        object fgLabel1: TfgLabel
+          Text = 'Width'
+          ColorName = 'Theme Dark\On Surface\Variant'
+          HorzAlign = Center
+          PositionMode = Relative
+          RelativePosition.Left = -16.000000000000000000
+          RelativePosition.Top = 24.000000000000000000
+          Size.Width = 138.000000000000000000
+          Size.Height = 23.000000000000000000
+          SavedSizeWidth = 82s
+          SavedSizeHeight = 23s
+          ColorDefaultName = 'Theme Dark\Text\Text'
+        end
+        object nlpWidth: TfgNumberListPicker
+          Min = 1.000000000000000000
+          Value = 16.000000000000000000
+          FormatKind = Integer
+          TextColorName = 'Theme Dark\On Surface'
+          Alignment.FlexGrow = 1.000000000000000000
+          PositionMode = Relative
+          Position.Y = 23.000000000000000000
+          RelativePosition.Left = 40.000000000000000000
+          RelativePosition.Top = 16.000000000000000000
+          Size.Width = 138.000000000000000000
+          Size.Height = 158.000000000000000000
+          SavedSizeWidth = 121s
+          SavedSizeHeight = 212s
+        end
+      end
+      object fgLayout3: TfgLayout
+        AlignmentChildren.Direction = Column
+        Alignment.FlexGrow = 1.000000000000000000
+        PositionMode = Relative
+        Position.X = 138.000000000000000000
+        RelativePosition.Left = 8.000000000000000000
+        RelativePosition.Top = 8.000000000000000000
+        Size.Width = 138.000000000000000000
+        Size.Height = 181.000000000000000000
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+        object fgLabel2: TfgLabel
+          Text = 'Height'
+          ColorName = 'Theme Dark\On Surface\Variant'
+          HorzAlign = Center
+          PositionMode = Relative
+          RelativePosition.Left = -16.000000000000000000
+          RelativePosition.Top = 24.000000000000000000
+          Size.Width = 138.000000000000000000
+          Size.Height = 23.000000000000000000
+          SavedSizeWidth = 82s
+          SavedSizeHeight = 23s
+          ColorDefaultName = 'Theme Dark\Text\Text'
+        end
+        object nlpHeight: TfgNumberListPicker
+          Min = 1.000000000000000000
+          Value = 16.000000000000000000
+          FormatKind = Integer
+          TextColorName = 'Theme Dark\On Surface'
+          Alignment.FlexGrow = 1.000000000000000000
+          PositionMode = Relative
+          Position.Y = 23.000000000000000000
+          RelativePosition.Left = 40.000000000000000000
+          RelativePosition.Top = 16.000000000000000000
+          Size.Width = 138.000000000000000000
+          Size.Height = 158.000000000000000000
+          SavedSizeWidth = 121s
+          SavedSizeHeight = 212s
+        end
+      end
+    end
+    inherited fgLine2: TfgLine
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 1s
+      StrokeColorDefaultName = 'Theme Dark/'
+      FillColorDefaultName = 'Theme Dark/'
+    end
+    inherited lFooter: TfgLayout
+      Position.Y = 317.000000000000000000
+      Margins.Bottom = 8.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 36s
+      inherited btnDisagree: TfgButton
+        Text = 'Cancel'
+        OnTap = btnDisagreeTap
+        SavedSizeWidth = 98s
+        SavedSizeHeight = 36s
+      end
+      inherited btnAgree: TfgButton
+        Text = 'Save'
+        OnTap = btnAgreeTap
+        SavedSizeWidth = 81s
+        SavedSizeHeight = 36s
+      end
+    end
+  end
+end

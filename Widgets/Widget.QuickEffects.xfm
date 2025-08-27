@@ -1,0 +1,53 @@
+inherited Frame1: TFrame1
+  Size.Width = 383.000000000000000000
+  Width = 383.000000000000000000
+  SavedSizeWidth = 383s
+  SavedSizeHeight = 184s
+  inherited cpBorder: TfgCardPanel
+    Size.Width = 367.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    inherited lTitle: TfgLabel
+      Text = 'Quick Effects'
+      Size.Width = 335.000000000000000000
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 28s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    object fgCheckBox1: TfgCheckBox
+      Text = 'Demo mode'
+      Position.X = 24.000000000000000000
+      Position.Y = 64.000000000000000000
+      RelativePosition.Left = 24.000000000000000000
+      RelativePosition.Top = 64.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 25.000000000000000000
+      SavedSizeWidth = 120s
+      SavedSizeHeight = 25s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    object fgLottieImage1: TfgLottieImage
+      AnimationName = 'Animations\Demo'
+      Position.X = 238.000000000000000000
+      Position.Y = 56.000000000000000000
+      RelativePosition.DefinedValues = [Top, Right]
+      RelativePosition.Top = 56.000000000000000000
+      RelativePosition.Right = 24.000000000000000000
+      Size.Width = 105.000000000000000000
+      Size.Height = 105.000000000000000000
+      SavedSizeWidth = 105s
+      SavedSizeHeight = 105s
+    end
+    object fgButton1: TfgButton
+      Text = 'fgButton1'
+      Position.X = 40.000000000000000000
+      Position.Y = 96.000000000000000000
+      RelativePosition.Left = 40.000000000000000000
+      RelativePosition.Top = 96.000000000000000000
+      Size.Width = 120.000000000000000000
+      Size.Height = 36.000000000000000000
+      SavedSizeWidth = 120s
+      SavedSizeHeight = 36s
+    end
+  end
+end

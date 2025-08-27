@@ -1,0 +1,424 @@
+object FragmentDashboard: TFragmentDashboard
+  AlignmentChildren.Direction = Column
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 459.000000000000000000
+  Size.Height = 778.000000000000000000
+  Height = 778.000000000000000000
+  Width = 459.000000000000000000
+  SavedSizeWidth = 459s
+  SavedSizeHeight = 778s
+  object sbContainer: TfgVerticalScrollBox
+    ScrollGlowColorName = 'Theme Light\Primary'
+    AlignmentChildren.Direction = Column
+    Padding.Bottom = 24.000000000000000000
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    RelativePosition.Left = 184.000000000000000000
+    RelativePosition.Top = 304.000000000000000000
+    Size.Width = 459.000000000000000000
+    Size.Height = 778.000000000000000000
+    SavedSizeWidth = 459s
+    SavedSizeHeight = 0s
+    inline FrameBrightness: TWidgetBrightness
+      Alignment.FlexGrow = 1.000000000000000000
+      PositionMode = Relative
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 459.000000000000000000
+      Size.Height = 64.000000000000000000
+      Constraints.MinHeight = 64.000000000000000000
+      Constraints.MaxHeight = 64.000000000000000000
+      Margins.Top = 8.000000000000000000
+      Height = 64.000000000000000000
+      Width = 459.000000000000000000
+      SavedSizeWidth = 313s
+      SavedSizeHeight = 64s
+      inherited cpBorder: TfgCardPanel
+        Size.Width = 443.000000000000000000
+        SavedSizeWidth = 313s
+        SavedSizeHeight = 122s
+        inherited btnPower: TfgButton
+          SavedSizeWidth = 32s
+          SavedSizeHeight = 36s
+        end
+        inherited tbBrigthness: TFrameBrigthnessTrackbar
+          Size.Width = 379.000000000000000000
+          Width = 379.000000000000000000
+          SavedSizeWidth = 320s
+          SavedSizeHeight = 32s
+          inherited rBackground: TfgRectangle
+            Size.Width = 379.000000000000000000
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+            StrokeColorDefaultName = 'Theme/'
+            FillColorDefaultName = 'Theme/'
+          end
+          inherited lTrack: TfgLayout
+            SavedSizeWidth = 129s
+            SavedSizeHeight = 50s
+            inherited rThumb: TfgRectangle
+              SavedSizeWidth = 73s
+              SavedSizeHeight = 50s
+              StrokeColorDefaultName = 'Theme/'
+              FillColorDefaultName = 'Theme/'
+            end
+            inherited imgIcon: TfgImage
+              SavedSizeWidth = 24s
+              SavedSizeHeight = 32s
+            end
+          end
+        end
+      end
+    end
+    object lRow1: TfgLayout
+      PositionMode = Relative
+      Position.Y = 72.000000000000000000
+      RelativePosition.Left = 200.000000000000000000
+      RelativePosition.Top = 256.000000000000000000
+      Size.Width = 459.000000000000000000
+      Size.Height = 146.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 146s
+      inline WidgetDemo1: TWidgetDemo
+        Alignment.FlexGrow = 1.000000000000000000
+        PositionMode = Relative
+        RelativePosition.Left = -8.000000000000000000
+        RelativePosition.Top = 72.000000000000000000
+        Size.Width = 220.000000000000000000
+        Size.Height = 146.000000000000000000
+        Constraints.MinWidth = 200.000000000000000000
+        Constraints.MaxWidth = 220.000000000000000000
+        Constraints.MinHeight = 146.000000000000000000
+        Constraints.MaxHeight = 146.000000000000000000
+        Height = 146.000000000000000000
+        Width = 220.000000000000000000
+        SavedSizeWidth = 220s
+        SavedSizeHeight = 146s
+        inherited cpBorder: TfgCardPanel
+          Locked = True
+          Size.Width = 204.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          inherited swSwitch: TfgSwitch
+            Position.X = 144.000000000000000000
+            SavedSizeWidth = 44s
+            SavedSizeHeight = 26s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+          inherited fgLottieImage1: TfgLottieImage
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+          end
+          inherited lDescription: TfgLabel
+            Size.Width = 172.000000000000000000
+            SavedSizeWidth = 145s
+            SavedSizeHeight = 16s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+          inherited lTitle: TfgLabel
+            Size.Width = 172.000000000000000000
+            SavedSizeWidth = 82s
+            SavedSizeHeight = 23s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+        end
+      end
+      inline WidgetQuickClock1: TWidgetQuickClock
+        Alignment.FlexGrow = 1.000000000000000000
+        PositionMode = Relative
+        Position.X = 220.000000000000000000
+        RelativePosition.Left = 0.000000000000000000
+        RelativePosition.Top = 0.000000000000000000
+        Size.Width = 220.000000000000000000
+        Size.Height = 146.000000000000000000
+        Constraints.MinWidth = 200.000000000000000000
+        Constraints.MaxWidth = 220.000000000000000000
+        Constraints.MinHeight = 146.000000000000000000
+        Constraints.MaxHeight = 146.000000000000000000
+        Height = 146.000000000000000000
+        Width = 220.000000000000000000
+        SavedSizeWidth = 220s
+        SavedSizeHeight = 146s
+        inherited cpBorder: TfgCardPanel
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          inherited swSwitch: TfgSwitch
+            SavedSizeWidth = 44s
+            SavedSizeHeight = 26s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+          inherited fgLottieImage1: TfgLottieImage
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+          end
+          inherited lDescription: TfgLabel
+            RelativePosition.Right = 16.000000000000000000
+            Size.Width = 172.000000000000000000
+            SavedSizeWidth = 145s
+            SavedSizeHeight = 16s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+          inherited lTitle: TfgLabel
+            RelativePosition.Right = 16.000000000000000000
+            Size.Width = 172.000000000000000000
+            SavedSizeWidth = 82s
+            SavedSizeHeight = 23s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+        end
+      end
+    end
+    inline WidgetEffects1: TWidgetEffects
+      AlignmentChildren.Direction = Column
+      PositionMode = Relative
+      Position.Y = 218.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 459.000000000000000000
+      Size.Height = 190.000000000000000000
+      Constraints.MinHeight = 190.000000000000000000
+      Constraints.MaxHeight = 190.000000000000000000
+      Margins.Bottom = 8.000000000000000000
+      Height = 190.000000000000000000
+      Width = 459.000000000000000000
+      SavedSizeWidth = 400s
+      SavedSizeHeight = 190s
+      inherited lTitle: TfgLabel
+        Size.Width = 443.000000000000000000
+        SavedSizeWidth = 400s
+        SavedSizeHeight = 28s
+        ColorDefaultName = 'Theme\Text\Text'
+      end
+      inherited btnViewAll: TfgButton
+        Position.X = 358.000000000000000000
+        SavedSizeWidth = 85s
+        SavedSizeHeight = 28s
+      end
+      inherited cvRandomEffects: TfgCollectionView
+        OnTapItem = WidgetEffects1cvRandomEffectsTapItem
+        Size.Width = 459.000000000000000000
+        Size.Height = 138.000000000000000000
+        SavedSizeWidth = 400s
+        SavedSizeHeight = 0s
+        inherited cvRandomEffects_Styles: TfgCollectionViewStyles
+          SavedSizeWidth = 400s
+          SavedSizeHeight = 0s
+          inherited cvRandomEffects_Style1: TfgCollectionViewStyle
+            Size.Height = 138.000000000000000000
+            SavedSizeWidth = 146s
+            SavedSizeHeight = 138s
+            inherited cpBorder: TfgCardPanel
+              Size.Height = 122.000000000000000000
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+              inherited imgPreview: TfgImage
+                Size.Height = 122.000000000000000000
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+              end
+            end
+          end
+        end
+      end
+    end
+    object lRow2: TfgLayout
+      PositionMode = Relative
+      Position.Y = 416.000000000000000000
+      RelativePosition.Left = 200.000000000000000000
+      RelativePosition.Top = 336.000000000000000000
+      Size.Width = 459.000000000000000000
+      Size.Height = 146.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 146s
+      inline WidgetWeather1: TWidgetWeather
+        Alignment.FlexGrow = 2.000000000000000000
+        PositionMode = Relative
+        RelativePosition.Left = 0.000000000000000000
+        RelativePosition.Top = 0.000000000000000000
+        Size.Width = 239.333328247070300000
+        Size.Height = 146.000000000000000000
+        Constraints.MinWidth = 200.000000000000000000
+        Constraints.MinHeight = 146.000000000000000000
+        Constraints.MaxHeight = 146.000000000000000000
+        Height = 146.000000000000000000
+        Width = 239.333328247070300000
+        SavedSizeWidth = 200s
+        SavedSizeHeight = 146s
+        inherited cpBorder: TfgCardPanel
+          Size.Width = 223.333328247070300000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          inherited swSwitch: TfgSwitch
+            Position.X = 163.333328247070300000
+            SavedSizeWidth = 44s
+            SavedSizeHeight = 26s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+          inherited fgLottieImage1: TfgLottieImage
+            Position.X = -8.000000000000000000
+            RelativePosition.Left = -8.000000000000000000
+            RelativePosition.Top = 0.000000000000000000
+            Size.Height = 81.000000000000000000
+            SavedSizeWidth = 121s
+            SavedSizeHeight = 81s
+          end
+          inherited lDescription: TfgLabel
+            Size.Width = 191.333328247070300000
+            SavedSizeWidth = 145s
+            SavedSizeHeight = 16s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+          inherited lTitle: TfgLabel
+            Size.Width = 191.333328247070300000
+            SavedSizeWidth = 82s
+            SavedSizeHeight = 23s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+        end
+      end
+      inline WidgetText1: TWidgetText
+        AlignmentChildren.Direction = Column
+        Alignment.FlexGrow = 1.000000000000000000
+        PositionMode = Relative
+        Position.X = 239.333328247070300000
+        RelativePosition.Left = 0.000000000000000000
+        RelativePosition.Top = 0.000000000000000000
+        Size.Width = 219.666671752929700000
+        Size.Height = 146.000000000000000000
+        Constraints.MinWidth = 200.000000000000000000
+        Constraints.MinHeight = 146.000000000000000000
+        Constraints.MaxHeight = 146.000000000000000000
+        Height = 146.000000000000000000
+        Width = 219.666671752929700000
+        SavedSizeWidth = 287s
+        SavedSizeHeight = 111s
+        inherited cpBorder: TfgCardPanel
+          Size.Width = 203.666671752929700000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          inherited swSwitch: TfgSwitch
+            Position.X = 143.666671752929700000
+            SavedSizeWidth = 44s
+            SavedSizeHeight = 26s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+          inherited fgLottieImage1: TfgLottieImage
+            SavedSizeWidth = 97s
+            SavedSizeHeight = 50s
+          end
+          inherited lDescription: TfgLabel
+            Size.Width = 171.666671752929700000
+            SavedSizeWidth = 145s
+            SavedSizeHeight = 16s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+          inherited lTitle: TfgLabel
+            Size.Width = 171.666671752929700000
+            SavedSizeWidth = 82s
+            SavedSizeHeight = 23s
+            ColorDefaultName = 'Theme\Text\Text'
+          end
+        end
+      end
+    end
+    inline WidgetGames1: TWidgetGames
+      AlignmentChildren.Direction = Column
+      PositionMode = Relative
+      Position.Y = 562.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 459.000000000000000000
+      Size.Height = 200.000000000000000000
+      Constraints.MinHeight = 200.000000000000000000
+      Constraints.MaxHeight = 200.000000000000000000
+      Height = 200.000000000000000000
+      Width = 459.000000000000000000
+      Left = 216
+      Top = 600
+      SavedSizeWidth = 448s
+      SavedSizeHeight = 200s
+      inherited lGames: TfgLabel
+        Size.Width = 443.000000000000000000
+        SavedSizeWidth = 82s
+        SavedSizeHeight = 28s
+        ColorDefaultName = 'Theme\Text\Text'
+      end
+      inherited btnViewAll: TfgButton
+        Position.X = 358.000000000000000000
+        SavedSizeWidth = 85s
+        SavedSizeHeight = 28s
+      end
+      inherited sbGames: TfgHorizontalScrollBox
+        Size.Width = 459.000000000000000000
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 146s
+        inherited WidgetTetris: TWidgetGamePreview
+          SavedSizeWidth = 201s
+          SavedSizeHeight = 146s
+          inherited cpBorder: TfgCardPanel
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+            inherited fgImage1: TfgImage
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+            end
+            inherited fgLottieImage1: TfgLottieImage
+              SavedSizeWidth = 105s
+              SavedSizeHeight = 129s
+            end
+          end
+        end
+        inherited WidgetMaze: TWidgetGamePreview
+          SavedSizeWidth = 146s
+          SavedSizeHeight = 146s
+          inherited cpBorder: TfgCardPanel
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+            inherited fgImage1: TfgImage
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+            end
+            inherited fgLottieImage1: TfgLottieImage
+              SavedSizeWidth = 105s
+              SavedSizeHeight = 129s
+            end
+          end
+        end
+        inherited WidgetArcanoid: TWidgetGamePreview
+          SavedSizeWidth = 146s
+          SavedSizeHeight = 146s
+          inherited cpBorder: TfgCardPanel
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+            inherited fgImage1: TfgImage
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+            end
+            inherited fgLottieImage1: TfgLottieImage
+              SavedSizeWidth = 105s
+              SavedSizeHeight = 129s
+            end
+          end
+        end
+        inherited WidgetSnake: TWidgetGamePreview
+          SavedSizeWidth = 146s
+          SavedSizeHeight = 146s
+          inherited cpBorder: TfgCardPanel
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+            inherited fgImage1: TfgImage
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+            end
+            inherited fgLottieImage1: TfgLottieImage
+              SavedSizeWidth = 105s
+              SavedSizeHeight = 129s
+            end
+          end
+        end
+      end
+    end
+  end
+end

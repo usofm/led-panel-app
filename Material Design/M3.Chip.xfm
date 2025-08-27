@@ -1,0 +1,38 @@
+object FrameChip: TFrameChip
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 74.000000000000000000
+  Size.Height = 32.000000000000000000
+  Constraints.MinHeight = 32.000000000000000000
+  Constraints.MaxHeight = 32.000000000000000000
+  Margins.Right = 8.000000000000000000
+  Height = 32.000000000000000000
+  Width = 74.000000000000000000
+  SavedSizeWidth = 74s
+  SavedSizeHeight = 32s
+  object btnChip: TfgButton
+    Kind = Outlined
+    Appearance.ContentPadding.Left = 8.000000000000000000
+    Appearance.ContentPadding.Top = 4.000000000000000000
+    Appearance.ContentPadding.Right = 8.000000000000000000
+    Appearance.ContentPadding.Bottom = 4.000000000000000000
+    Appearance.Icon.Padding = 8.000000000000000000
+    Appearance.Icon.ColorName = 'Theme Light\Surface\Tint'
+    Appearance.Text.Font.Family = 'Roboto Medium'
+    Appearance.Text.Font.Size = 14.000000000000000000
+    Appearance.Text.Font.Default = [Style]
+    Appearance.Text.FontColorName = 'Theme Light\On Surface'
+    Appearance.Border.ColorName = 'Theme Light\Outline'
+    CharCase = Normal
+    Text = 'Label'
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    RelativePosition.Left = 40.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    Size.Width = 74.000000000000000000
+    Size.Height = 32.000000000000000000
+    OnTap = btnChipTap
+    SavedSizeWidth = 73s
+    SavedSizeHeight = 36s
+  end
+end

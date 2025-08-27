@@ -1,0 +1,98 @@
+inherited DialogInputBox: TDialogInputBox
+  Size.Width = 394.000000000000000000
+  Size.Height = 521.000000000000000000
+  SavedSizeWidth = 394s
+  SavedSizeHeight = 521s
+  inherited fgCardPanel1: TfgCardPanel
+    Position.X = 18.000000000000000000
+    Position.Y = 148.500000000000000000
+    Size.Width = 358.000000000000000000
+    Size.Height = 224.000000000000000000
+    SavedSizeWidth = 358s
+    SavedSizeHeight = 224s
+    inherited imgIcon: TfgImage
+      Position.X = 167.000000000000000000
+      Visible = False
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    inherited lTitle: TfgLabel
+      HorzAlign = Left
+      Position.Y = 24.000000000000000000
+      Size.Width = 310.000000000000000000
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 32s
+      ColorDefaultName = 'Theme Dark\Text\Text'
+    end
+    inherited fgLine1: TfgLine
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 1s
+      StrokeColorDefaultName = 'Theme Dark/'
+      FillColorDefaultName = 'Theme Dark/'
+    end
+    inherited lContent: TfgLayout
+      AlignmentChildren.Direction = Column
+      Position.Y = 72.000000000000000000
+      Size.Width = 310.000000000000000000
+      Size.Height = 68.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+      object lCaption: TfgLabel
+        Text = 'Caption'
+        ColorName = 'Theme Dark\On Surface\Variant'
+        Font.Family = 'Roboto'
+        Font.Size = 16.000000000000000000
+        Font.Default = [Style]
+        PositionMode = Relative
+        RelativePosition.Left = 16.000000000000000000
+        RelativePosition.Top = 8.000000000000000000
+        Size.Width = 310.000000000000000000
+        Size.Height = 24.000000000000000000
+        SavedSizeWidth = 82s
+        SavedSizeHeight = 24s
+        ColorDefaultName = 'Theme Dark\Text\Text'
+      end
+      object edInput: TfgEdit
+        Text = 'edInput'
+        ColorName = 'Theme Dark\On Surface'
+        TintColorName = 'Theme Dark\Primary'
+        PositionMode = Relative
+        Position.X = -4.000000000000000000
+        Position.Y = 24.000000000000000000
+        RelativePosition.Left = 64.000000000000000000
+        RelativePosition.Top = 56.000000000000000000
+        Size.Width = 318.000000000000000000
+        Size.Height = 44.000000000000000000
+        Margins.Left = -4.000000000000000000
+        Margins.Right = -4.000000000000000000
+        SavedSizeWidth = 97s
+        SavedSizeHeight = 44s
+      end
+    end
+    inherited fgLine2: TfgLine
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 1s
+      StrokeColorDefaultName = 'Theme Dark/'
+      FillColorDefaultName = 'Theme Dark/'
+    end
+    inherited lFooter: TfgLayout
+      Position.Y = 164.000000000000000000
+      Size.Width = 310.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 36s
+      inherited btnDisagree: TfgButton
+        Text = 'Cancel'
+        Position.X = 123.000000000000000000
+        SavedSizeWidth = 98s
+        SavedSizeHeight = 36s
+      end
+      inherited btnAgree: TfgButton
+        CharCase = Default
+        Text = 'OK'
+        Position.X = 229.000000000000000000
+        SavedSizeWidth = 81s
+        SavedSizeHeight = 36s
+      end
+    end
+  end
+end

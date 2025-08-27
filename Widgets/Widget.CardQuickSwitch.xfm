@@ -1,0 +1,79 @@
+inherited WidgetCardQuickSwitch: TWidgetCardQuickSwitch
+  Size.Width = 200.000000000000000000
+  Size.Height = 146.000000000000000000
+  Constraints.MinWidth = 200.000000000000000000
+  Constraints.MinHeight = 146.000000000000000000
+  Constraints.MaxHeight = 146.000000000000000000
+  Height = 146.000000000000000000
+  Width = 200.000000000000000000
+  SavedSizeWidth = 200s
+  SavedSizeHeight = 146s
+  inherited cpBorder: TfgCardPanel
+    Size.Width = 184.000000000000000000
+    Size.Height = 130.000000000000000000
+    HitTest = True
+    OnTap = cpBorderTap
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    object swSwitch: TfgSwitch
+      TintColorName = 'Theme Light\Primary'
+      OnChanged = swSwitchChanged
+      Position.X = 124.000000000000000000
+      Position.Y = 16.000000000000000000
+      RelativePosition.DefinedValues = [Top, Right]
+      RelativePosition.Top = 16.000000000000000000
+      RelativePosition.Right = 16.000000000000000000
+      Size.Width = 44.000000000000000000
+      Size.Height = 26.000000000000000000
+      SavedSizeWidth = 44s
+      SavedSizeHeight = 26s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    object fgLottieImage1: TfgLottieImage
+      AutoPlay = False
+      Position.X = 16.000000000000000000
+      Position.Y = 16.000000000000000000
+      RelativePosition.Left = 16.000000000000000000
+      RelativePosition.Top = 16.000000000000000000
+      Size.Width = 50.000000000000000000
+      Size.Height = 50.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+    end
+    object lDescription: TfgLabel
+      Text = 'Description'
+      ColorName = 'Theme Light\On Surface\Variant'
+      Font.Family = 'Roboto'
+      Font.Size = 12.000000000000000000
+      Font.Default = [Style]
+      Position.X = 16.000000000000000000
+      Position.Y = 98.000000000000000000
+      RelativePosition.DefinedValues = [Left, Right, Bottom]
+      RelativePosition.Left = 16.000000000000000000
+      RelativePosition.Right = 16.000000000000000000
+      RelativePosition.Bottom = 16.000000000000000000
+      Size.Width = 152.000000000000000000
+      Size.Height = 16.000000000000000000
+      SavedSizeWidth = 145s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    object lTitle: TfgLabel
+      Text = 'Title'
+      ColorName = 'Theme Light\On Surface'
+      Font.Size = 16.000000000000000000
+      Font.Default = [Family, Style]
+      Position.X = 16.000000000000000000
+      Position.Y = 75.000000000000000000
+      RelativePosition.DefinedValues = [Left, Right, Bottom]
+      RelativePosition.Left = 16.000000000000000000
+      RelativePosition.Right = 16.000000000000000000
+      RelativePosition.Bottom = 32.000000000000000000
+      Size.Width = 152.000000000000000000
+      Size.Height = 23.000000000000000000
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 23s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+end

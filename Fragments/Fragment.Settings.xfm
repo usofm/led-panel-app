@@ -1,0 +1,105 @@
+object FragmentSettings: TFragmentSettings
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 296.000000000000000000
+  Size.Height = 688.000000000000000000
+  Height = 688.000000000000000000
+  Width = 296.000000000000000000
+  SavedSizeWidth = 296s
+  SavedSizeHeight = 688s
+  object lmSettings: TfgListMenu
+    Appearance.Divider.ColorName = 'Theme Light\Outline'
+    Appearance.Primary.ColorName = 'Theme Light\On Surface'
+    Appearance.Secondary.ColorName = 'Theme Light\On Surface\Variant'
+    Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+    Items = <
+      item
+        Title = 'Device'
+        Style = ItemsSection
+        ShowDivider = False
+      end
+      item
+        Title = 'Name'
+        Description = 'WiFiPanel'
+        IconName = 'Settings\Device'
+        Name = 'DeviceName'
+      end
+      item
+        Title = 'Matrix settings'
+        Style = ItemsSection
+      end
+      item
+        Title = 'Width'
+        Description = '16'
+        IconName = 'Settings\Width'
+        Name = 'MatrixWidth'
+      end
+      item
+        Title = 'Height'
+        Description = '16'
+        IconName = 'Settings\Height'
+        Name = 'MatrixHeight'
+      end
+      item
+        Title = 'Connector Corner'
+        Description = 'Right-Bottom'
+        IconName = 'Settings\Corner'
+        Name = 'MatrixConnectorCorner'
+      end
+      item
+        Title = 'Stripe Direction'
+        Description = 'Top'
+        IconName = 'Settings\Direction'
+        Name = 'MatrixStripeDirection'
+      end
+      item
+        Title = 'Access Point'
+        Style = ItemsSection
+      end
+      item
+        Title = 'Name'
+        Description = 'PanelAP'
+        IconName = 'Settings\Wifi'
+        Name = 'APName'
+      end
+      item
+        Title = 'Password'
+        Description = '12341234'
+        IconName = 'Settings\Password'
+        Name = 'APPassword'
+      end
+      item
+        Title = 'Weather'
+        Style = ItemsSection
+      end
+      item
+        Title = 'Server'
+        Description = 'Yandex Weather'
+        IconName = 'Settings\Weather Server'
+        Name = 'WeatherServer'
+      end
+      item
+        Title = 'Update interval'
+        Description = '15 minutes'
+        IconName = 'Settings\Update Interval'
+        Name = 'WeatherUpdateInterval'
+      end
+      item
+        Title = 'Temperature'
+        Description = 'Celsius'
+        IconName = 'Settings\Temperature'
+        Name = 'WeatherTemperature'
+      end>
+    SelectionMode = None
+    SelectionColorName = 'Theme Light\Secondary\Fixed\Dim'
+    OnTapItem = lmSettingsTapItem
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    RelativePosition.Left = 8.000000000000000000
+    RelativePosition.Top = 24.000000000000000000
+    Size.Width = 296.000000000000000000
+    Size.Height = 688.000000000000000000
+    SavedSizeWidth = 337s
+    SavedSizeHeight = 681s
+  end
+end

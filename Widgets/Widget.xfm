@@ -1,0 +1,33 @@
+object FrameWidget: TFrameWidget
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 287.000000000000000000
+  Size.Height = 184.000000000000000000
+  Height = 184.000000000000000000
+  Width = 287.000000000000000000
+  SavedSizeWidth = 287s
+  SavedSizeHeight = 184s
+  object cpBorder: TfgCardPanel
+    CornerRadius = 16.000000000000000000
+    BackgroundColorName = 'Theme Light\Surface\Container'
+    Alignment.FlexGrow = 1.000000000000000000
+    Locked = True
+    Padding.Left = 8.000000000000000000
+    Padding.Top = 8.000000000000000000
+    Padding.Right = 8.000000000000000000
+    Padding.Bottom = 8.000000000000000000
+    PositionMode = Relative
+    Position.X = 8.000000000000000000
+    Position.Y = 8.000000000000000000
+    RelativePosition.Left = 136.000000000000000000
+    RelativePosition.Top = 96.000000000000000000
+    Size.Width = 271.000000000000000000
+    Size.Height = 168.000000000000000000
+    Margins.Left = 8.000000000000000000
+    Margins.Top = 8.000000000000000000
+    Margins.Right = 8.000000000000000000
+    Margins.Bottom = 8.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+  end
+end

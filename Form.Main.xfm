@@ -1,0 +1,858 @@
+object FormMain: TFormMain
+  ThemeName = 'Theme Dark'
+  OnSafeAreaChanged = fgFormSafeAreaChanged
+  BackgroundName = 'Theme Dark\Background'
+  Size.Width = 457.000000000000000000
+  Size.Height = 836.000000000000000000
+  SavedSizeWidth = 457s
+  SavedSizeHeight = 836s
+  object cpNavBar: TfgCardPanel
+    CornerRadius = 0.000000000000000000
+    BackgroundColorName = 'Theme Dark\Surface\Container'
+    Elevation = 4.000000000000000000
+    AlignmentChildren.JustifyContent = Center
+    AlignmentChildren.AlignItems = Center
+    AlignmentChildren.AlignContent = Center
+    Padding.Left = 16.000000000000000000
+    Padding.Top = 24.000000000000000000
+    Padding.Right = 16.000000000000000000
+    Padding.Bottom = 8.000000000000000000
+    PositionMode = Relative
+    RelativePosition.Left = 152.000000000000000000
+    RelativePosition.Top = 272.000000000000000000
+    Size.Width = 457.000000000000000000
+    Size.Height = 80.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 80s
+    object btnNavBack: TfgButton
+      Kind = Text
+      Appearance.Icon.Size.Width = 24.000000000000000000
+      Appearance.Icon.Size.Height = 24.000000000000000000
+      Appearance.Icon.Location = Center
+      Text = 'Back'
+      IconName = 'Controls\Left'
+      TintColorName = 'Theme Dark\On Surface'
+      Position.X = 16.000000000000000000
+      Position.Y = 40.000000000000000000
+      RelativePosition.DefinedValues = [Left, Bottom]
+      RelativePosition.Left = 16.000000000000000000
+      RelativePosition.Bottom = 8.000000000000000000
+      Size.Width = 32.000000000000000000
+      Size.Height = 32.000000000000000000
+      Visible = False
+      OnTap = btnNavBackTap
+      SavedSizeWidth = 32s
+      SavedSizeHeight = 32s
+    end
+    object btnDeviceStatus: TfgButton
+      Kind = Contained
+      Appearance.ContentPadding.Left = 8.000000000000000000
+      Appearance.ContentPadding.Top = 0.000000000000000000
+      Appearance.ContentPadding.Right = 8.000000000000000000
+      Appearance.ContentPadding.Bottom = 0.000000000000000000
+      Appearance.Icon.Size.Width = 16.000000000000000000
+      Appearance.Icon.Size.Height = 16.000000000000000000
+      Appearance.Icon.ColorName = 'Theme Dark\Error'
+      Appearance.Border.CornerRadius = 16.000000000000000000
+      Text = 'LED Bag'
+      IconName = 'NavigationBar\Status'
+      TintColorName = 'Theme Dark\Inverse\On Surface'
+      Alignment.AlignSelf = FlexEnd
+      PositionMode = Relative
+      Position.X = 178.500000000000000000
+      Position.Y = 40.000000000000000000
+      RelativePosition.Left = 112.000000000000000000
+      RelativePosition.Top = 16.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 32.000000000000000000
+      OnTap = btnDeviceStatusTap
+      SavedSizeWidth = 100s
+      SavedSizeHeight = 32s
+    end
+  end
+  object plPages: TfgPagerLayout
+    SwipeEnabled = False
+    PageIndex = 0
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    Position.Y = 80.000000000000000000
+    RelativePosition.Left = 120.000000000000000000
+    RelativePosition.Top = 360.000000000000000000
+    Size.Width = 457.000000000000000000
+    Size.Height = 700.000000000000000000
+    Margins.Bottom = -24.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    inline FrameDashboard: TFragmentDashboard
+      AlignmentChildren.Direction = Column
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 457.000000000000000000
+      Size.Height = 700.000000000000000000
+      Margins.Bottom = 24.000000000000000000
+      Height = 700.000000000000000000
+      Width = 457.000000000000000000
+      SavedSizeWidth = 457s
+      SavedSizeHeight = 700s
+      inherited sbContainer: TfgVerticalScrollBox
+        ScrollGlowColorName = 'Theme Dark\Primary'
+        Size.Width = 457.000000000000000000
+        Size.Height = 700.000000000000000000
+        SavedSizeWidth = 446s
+        SavedSizeHeight = 0s
+        inherited FrameBrightness: TWidgetBrightness
+          Size.Width = 457.000000000000000000
+          Width = 457.000000000000000000
+          SavedSizeWidth = 313s
+          SavedSizeHeight = 64s
+          inherited cpBorder: TfgCardPanel
+            BackgroundColorName = 'Theme Dark\Surface\Container'
+            Size.Width = 441.000000000000000000
+            SavedSizeWidth = 313s
+            SavedSizeHeight = 122s
+            inherited btnPower: TfgButton
+              Appearance.Icon.ColorName = 'Theme Dark\Primary'
+              Appearance.Background.FillColorName = 'Theme Dark\On Primary'
+              SavedSizeWidth = 32s
+              SavedSizeHeight = 36s
+            end
+            inherited tbBrigthness: TFrameBrigthnessTrackbar
+              Size.Width = 377.000000000000000000
+              Width = 377.000000000000000000
+              SavedSizeWidth = 320s
+              SavedSizeHeight = 32s
+              inherited rBackground: TfgRectangle
+                Fill.ColorName = 'Theme Dark\Primary\Container'
+                Size.Width = 377.000000000000000000
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+                StrokeColorDefaultName = 'Theme Dark/'
+                FillColorDefaultName = 'Theme Dark/'
+              end
+              inherited lTrack: TfgLayout
+                SavedSizeWidth = 129s
+                SavedSizeHeight = 50s
+                inherited rThumb: TfgRectangle
+                  Fill.ColorName = 'Theme Dark\Primary'
+                  SavedSizeWidth = 73s
+                  SavedSizeHeight = 50s
+                  StrokeColorDefaultName = 'Theme Dark/'
+                  FillColorDefaultName = 'Theme Dark/'
+                end
+                inherited imgIcon: TfgImage
+                  TintColorName = 'Theme Dark\On Primary'
+                  SavedSizeWidth = 24s
+                  SavedSizeHeight = 32s
+                end
+              end
+            end
+          end
+        end
+        inherited lRow1: TfgLayout
+          Size.Width = 457.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 146s
+          inherited WidgetDemo1: TWidgetDemo
+            Constraints.MinWidth = 180.000000000000000000
+            SavedSizeWidth = 220s
+            SavedSizeHeight = 146s
+            inherited cpBorder: TfgCardPanel
+              BackgroundColorName = 'Theme Dark\Surface\Container'
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+              inherited swSwitch: TfgSwitch
+                TintColorName = 'Theme Dark\Primary'
+                SavedSizeWidth = 44s
+                SavedSizeHeight = 26s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+              inherited fgLottieImage1: TfgLottieImage
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+              end
+              inherited lDescription: TfgLabel
+                ColorName = 'Theme Dark\On Surface'
+                SavedSizeWidth = 145s
+                SavedSizeHeight = 16s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+              inherited lTitle: TfgLabel
+                ColorName = 'Theme Dark\On Surface'
+                RelativePosition.Right = 16.500000000000000000
+                Size.Width = 171.500000000000000000
+                SavedSizeWidth = 82s
+                SavedSizeHeight = 23s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+            end
+          end
+          inherited WidgetQuickClock1: TWidgetQuickClock
+            Constraints.MinWidth = 180.000000000000000000
+            SavedSizeWidth = 220s
+            SavedSizeHeight = 146s
+            inherited cpBorder: TfgCardPanel
+              BackgroundColorName = 'Theme Dark\Surface\Container'
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+              inherited swSwitch: TfgSwitch
+                TintColorName = 'Theme Dark\Primary'
+                SavedSizeWidth = 44s
+                SavedSizeHeight = 26s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+              inherited fgLottieImage1: TfgLottieImage
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+              end
+              inherited lDescription: TfgLabel
+                ColorName = 'Theme Dark\On Surface'
+                SavedSizeWidth = 145s
+                SavedSizeHeight = 16s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+              inherited lTitle: TfgLabel
+                ColorName = 'Theme Dark\On Surface'
+                SavedSizeWidth = 82s
+                SavedSizeHeight = 23s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+            end
+          end
+        end
+        inherited WidgetEffects1: TWidgetEffects
+          Alignment.FlexGrow = 1.000000000000000000
+          Size.Width = 457.000000000000000000
+          Width = 457.000000000000000000
+          SavedSizeWidth = 400s
+          SavedSizeHeight = 190s
+          inherited lTitle: TfgLabel
+            ColorName = 'Theme Dark\On Surface'
+            Size.Width = 441.000000000000000000
+            SavedSizeWidth = 400s
+            SavedSizeHeight = 28s
+            ColorDefaultName = 'Theme Dark\Text\Text'
+          end
+          inherited btnViewAll: TfgButton
+            TintColorName = 'Theme Dark\Primary'
+            Position.X = 356.000000000000000000
+            SavedSizeWidth = 85s
+            SavedSizeHeight = 28s
+          end
+          inherited cvRandomEffects: TfgCollectionView
+            Size.Width = 457.000000000000000000
+            SavedSizeWidth = 400s
+            SavedSizeHeight = 0s
+            inherited cvRandomEffects_Styles: TfgCollectionViewStyles
+              SavedSizeWidth = 400s
+              SavedSizeHeight = 0s
+              inherited cvRandomEffects_Style1: TfgCollectionViewStyle
+                SavedSizeWidth = 146s
+                SavedSizeHeight = 138s
+                inherited cpBorder: TfgCardPanel
+                  SavedSizeWidth = 50s
+                  SavedSizeHeight = 50s
+                  inherited imgPreview: TfgImage
+                    SavedSizeWidth = 50s
+                    SavedSizeHeight = 50s
+                  end
+                end
+              end
+            end
+          end
+        end
+        inherited lRow2: TfgLayout
+          Size.Width = 457.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 146s
+          inherited WidgetWeather1: TWidgetWeather
+            Size.Width = 238.000000000000000000
+            Width = 238.000000000000000000
+            SavedSizeWidth = 200s
+            SavedSizeHeight = 146s
+            inherited cpBorder: TfgCardPanel
+              BackgroundColorName = 'Theme Dark\Surface\Container'
+              Size.Width = 222.000000000000000000
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+              inherited swSwitch: TfgSwitch
+                TintColorName = 'Theme Dark\Primary'
+                Position.X = 162.000000000000000000
+                SavedSizeWidth = 44s
+                SavedSizeHeight = 26s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+              inherited fgLottieImage1: TfgLottieImage
+                Size.Height = 121.000000000000000000
+                SavedSizeWidth = 121s
+                SavedSizeHeight = 121s
+              end
+              inherited lDescription: TfgLabel
+                ColorName = 'Theme Dark\On Surface\Variant'
+                RelativePosition.Right = 16.333343505859380000
+                Size.Width = 189.666656494140600000
+                SavedSizeWidth = 145s
+                SavedSizeHeight = 16s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+              inherited lTitle: TfgLabel
+                ColorName = 'Theme Dark\On Surface'
+                Size.Width = 150.666671752929700000
+                SavedSizeWidth = 82s
+                SavedSizeHeight = 23s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+            end
+          end
+          inherited WidgetText1: TWidgetText
+            Position.X = 238.000000000000000000
+            Size.Width = 219.000000000000000000
+            Width = 219.000000000000000000
+            SavedSizeWidth = 287s
+            SavedSizeHeight = 111s
+            inherited cpBorder: TfgCardPanel
+              BackgroundColorName = 'Theme Dark\Surface\Container'
+              Size.Width = 203.000000000000000000
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+              inherited swSwitch: TfgSwitch
+                TintColorName = 'Theme Dark\Primary'
+                Position.X = 143.000000000000000000
+                SavedSizeWidth = 44s
+                SavedSizeHeight = 26s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+              inherited fgLottieImage1: TfgLottieImage
+                SavedSizeWidth = 97s
+                SavedSizeHeight = 50s
+              end
+              inherited lDescription: TfgLabel
+                ColorName = 'Theme Dark\On Surface\Variant'
+                Size.Width = 151.333328247070300000
+                SavedSizeWidth = 145s
+                SavedSizeHeight = 16s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+              inherited lTitle: TfgLabel
+                ColorName = 'Theme Dark\On Surface'
+                RelativePosition.Right = 15.000000000000000000
+                Size.Width = 172.000000000000000000
+                SavedSizeWidth = 82s
+                SavedSizeHeight = 23s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+            end
+          end
+        end
+        inherited WidgetGames1: TWidgetGames
+          Size.Width = 457.000000000000000000
+          Width = 457.000000000000000000
+          SavedSizeWidth = 448s
+          SavedSizeHeight = 200s
+          inherited lGames: TfgLabel
+            ColorName = 'Theme Dark\On Surface'
+            Size.Width = 441.000000000000000000
+            SavedSizeWidth = 82s
+            SavedSizeHeight = 28s
+            ColorDefaultName = 'Theme Dark\Text\Text'
+          end
+          inherited btnViewAll: TfgButton
+            TintColorName = 'Theme Dark\Primary'
+            Position.X = 356.000000000000000000
+            SavedSizeWidth = 85s
+            SavedSizeHeight = 28s
+          end
+          inherited sbGames: TfgHorizontalScrollBox
+            Size.Width = 457.000000000000000000
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 146s
+            inherited WidgetTetris: TWidgetGamePreview
+              SavedSizeWidth = 201s
+              SavedSizeHeight = 146s
+              inherited cpBorder: TfgCardPanel
+                BackgroundColorName = 'Theme Dark\Surface\Variant'
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+                inherited fgImage1: TfgImage
+                  SavedSizeWidth = 50s
+                  SavedSizeHeight = 50s
+                end
+                inherited fgLottieImage1: TfgLottieImage
+                  SavedSizeWidth = 105s
+                  SavedSizeHeight = 129s
+                end
+              end
+            end
+            inherited WidgetMaze: TWidgetGamePreview
+              SavedSizeWidth = 146s
+              SavedSizeHeight = 146s
+              inherited cpBorder: TfgCardPanel
+                BackgroundColorName = 'Theme Dark\Surface\Variant'
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+                inherited fgImage1: TfgImage
+                  SavedSizeWidth = 50s
+                  SavedSizeHeight = 50s
+                end
+                inherited fgLottieImage1: TfgLottieImage
+                  SavedSizeWidth = 105s
+                  SavedSizeHeight = 129s
+                end
+              end
+            end
+            inherited WidgetArcanoid: TWidgetGamePreview
+              SavedSizeWidth = 146s
+              SavedSizeHeight = 146s
+              inherited cpBorder: TfgCardPanel
+                BackgroundColorName = 'Theme Dark\Surface\Variant'
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+                inherited fgImage1: TfgImage
+                  SavedSizeWidth = 50s
+                  SavedSizeHeight = 50s
+                end
+                inherited fgLottieImage1: TfgLottieImage
+                  SavedSizeWidth = 105s
+                  SavedSizeHeight = 129s
+                end
+              end
+            end
+            inherited WidgetSnake: TWidgetGamePreview
+              SavedSizeWidth = 146s
+              SavedSizeHeight = 146s
+              inherited cpBorder: TfgCardPanel
+                BackgroundColorName = 'Theme Dark\Surface\Variant'
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+                inherited fgImage1: TfgImage
+                  SavedSizeWidth = 50s
+                  SavedSizeHeight = 50s
+                end
+                inherited fgLottieImage1: TfgLottieImage
+                  SavedSizeWidth = 105s
+                  SavedSizeHeight = 129s
+                end
+              end
+            end
+          end
+        end
+      end
+    end
+    object fgLayout2: TfgLayout
+      Padding.Bottom = 24.000000000000000000
+      Position.X = 457.000000000000000000
+      RelativePosition.Left = 457.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 457.000000000000000000
+      Size.Height = 700.000000000000000000
+      SavedSizeWidth = 457s
+      SavedSizeHeight = 700s
+      inline FrameEffectsGallery: TFragmentEffects
+        AlignmentChildren.Direction = Column
+        Alignment.FlexGrow = 1.000000000000000000
+        PositionMode = Relative
+        RelativePosition.Left = 0.000000000000000000
+        RelativePosition.Top = 0.000000000000000000
+        Size.Width = 457.000000000000000000
+        Size.Height = 676.000000000000000000
+        Height = 676.000000000000000000
+        Width = 457.000000000000000000
+        Left = 144
+        Top = 88
+        SavedSizeWidth = 317s
+        SavedSizeHeight = 447s
+        inherited lHeader: TfgLayout
+          Size.Width = 457.000000000000000000
+          SavedSizeWidth = 317s
+          SavedSizeHeight = 50s
+          inherited FrameCategories: TFrameChips
+            Size.Width = 457.000000000000000000
+            Width = 457.000000000000000000
+            SavedSizeWidth = 320s
+            SavedSizeHeight = 32s
+            inherited sbChips: TfgHorizontalScrollBox
+              Size.Width = 457.000000000000000000
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+            end
+          end
+        end
+        inherited cvEffects: TfgCollectionView
+          Size.Width = 457.000000000000000000
+          Size.Height = 626.000000000000000000
+          SavedSizeWidth = 317s
+          SavedSizeHeight = 0s
+          inherited cvEffects_Styles: TfgCollectionViewStyles
+            SavedSizeWidth = 437s
+            SavedSizeHeight = 593s
+            inherited cvEffects_Style1: TfgCollectionViewStyle
+              Size.Width = 152.333328247070300000
+              Size.Height = 136.000000000000000000
+              SavedSizeWidth = 152.33332824707s
+              SavedSizeHeight = 136s
+              inherited fgImage1: TfgImage
+                Size.Width = 136.333328247070300000
+                Size.Height = 98.000000000000000000
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+              end
+              inherited fgLabel1: TfgLabel
+                ColorName = 'Theme Dark\On Surface'
+                Position.Y = 110.000000000000000000
+                Size.Width = 136.333328247070300000
+                SavedSizeWidth = 82s
+                SavedSizeHeight = 18s
+                ColorDefaultName = 'Theme Dark\Text\Text'
+              end
+            end
+          end
+        end
+      end
+    end
+    inline FrameGames: TFragmentGames
+      AlignmentChildren.Direction = Column
+      AlignmentChildren.JustifyContent = Center
+      Position.X = 914.000000000000000000
+      RelativePosition.Left = 914.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 457.000000000000000000
+      Size.Height = 700.000000000000000000
+      Height = 700.000000000000000000
+      Width = 457.000000000000000000
+      SavedSizeWidth = 457s
+      SavedSizeHeight = 700s
+      inherited fgCollectionView1: TfgCollectionView
+        SelectionOptions.ColorName = 'Theme Dark\Primary\Fixed'
+        SelectionColorName = 'Theme Dark\Primary\Fixed'
+        Alignment.FlexGrow = 1.000000000000000000
+        Size.Width = 457.000000000000000000
+        SavedSizeWidth = 200s
+        SavedSizeHeight = 143s
+        inherited fgCollectionView1_Styles: TfgCollectionViewStyles
+          SavedSizeWidth = 437s
+          SavedSizeHeight = 145s
+          inherited fgCollectionView1_Style2: TfgCollectionViewStyle
+            SavedSizeWidth = 120s
+            SavedSizeHeight = 143s
+            inherited fgCardPanel1: TfgCardPanel
+              Size.Height = 96.000000000000000000
+              SavedSizeWidth = 73s
+              SavedSizeHeight = 73s
+              inherited fgImage1: TfgImage
+                Size.Height = 96.000000000000000000
+                SavedSizeWidth = 50s
+                SavedSizeHeight = 50s
+              end
+            end
+            inherited fgLabel1: TfgLabel
+              ColorName = 'Theme Dark\On Surface'
+              Margins.Top = 8.000000000000000000
+              SavedSizeWidth = 82s
+              SavedSizeHeight = 23s
+              ColorDefaultName = 'Theme Dark\Text\Text'
+            end
+          end
+        end
+      end
+      inherited fgLayout1: TfgLayout
+        Position.X = 78.500000000000000000
+        Position.Y = 200.000000000000000000
+        SavedSizeWidth = 300s
+        SavedSizeHeight = 300s
+        inherited btnUp: TfgButton
+          TintColorName = 'Theme Dark\Inverse\On Surface'
+          SavedSizeWidth = 100s
+          SavedSizeHeight = 100s
+        end
+        inherited fgLayout2: TfgLayout
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 100s
+          inherited btnLeft: TfgButton
+            TintColorName = 'Theme Dark\Inverse\On Surface'
+            SavedSizeWidth = 100s
+            SavedSizeHeight = 100s
+          end
+          inherited btnRight: TfgButton
+            TintColorName = 'Theme Dark\Inverse\On Surface'
+            SavedSizeWidth = 100s
+            SavedSizeHeight = 100s
+          end
+        end
+        inherited btnDown: TfgButton
+          TintColorName = 'Theme Dark\Inverse\On Surface'
+          SavedSizeWidth = 100s
+          SavedSizeHeight = 100s
+        end
+      end
+    end
+    inline FramePainter: TFragmentPainter
+      AlignmentChildren.Direction = Column
+      AlignmentChildren.JustifyContent = SpaceBetween
+      BackgroundName = 'Painter\Background'
+      Position.X = 1371.000000000000000000
+      RelativePosition.Left = 1371.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 457.000000000000000000
+      Size.Height = 700.000000000000000000
+      Height = 700.000000000000000000
+      Width = 457.000000000000000000
+      SavedSizeWidth = 457s
+      SavedSizeHeight = 700s
+      inherited FramePainterToolbar1: TFramePainterToolbar
+        Size.Width = 441.000000000000000000
+        Width = 441.000000000000000000
+        SavedSizeWidth = 320s
+        SavedSizeHeight = 64s
+        inherited cpBorder: TfgCardPanel
+          Size.Width = 425.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          inherited btnPencil: TfgButton
+            Appearance.Icon.ColorName = 'Theme Dark\On Surface\Variant'
+            Appearance.Border.ColorName = 'Theme Dark\Outline'
+            SavedSizeWidth = 32s
+            SavedSizeHeight = 36s
+          end
+          inherited btnEraser: TfgButton
+            Appearance.Icon.ColorName = 'Theme Dark\On Surface\Variant'
+            Appearance.Border.ColorName = 'Theme Dark\Outline'
+            SavedSizeWidth = 32s
+            SavedSizeHeight = 36s
+          end
+          inherited btnClear: TfgButton
+            Appearance.Icon.ColorName = 'Theme Dark\On Surface\Variant'
+            Appearance.Border.ColorName = 'Theme Dark\Outline'
+            SavedSizeWidth = 32s
+            SavedSizeHeight = 36s
+          end
+          inherited fgSpacer1: TfgSpacer
+            Size.Width = 201.000000000000000000
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+          end
+          inherited btnDownload: TfgButton
+            Appearance.Icon.ColorName = 'Theme Dark\On Surface\Variant'
+            Appearance.Border.ColorName = 'Theme Dark\Outline'
+            Position.X = 341.000000000000000000
+            SavedSizeWidth = 32s
+            SavedSizeHeight = 36s
+          end
+          inherited btnOpen: TfgButton
+            Appearance.Icon.ColorName = 'Theme Dark\On Surface\Variant'
+            Appearance.Border.ColorName = 'Theme Dark\Outline'
+            Position.X = 381.000000000000000000
+            SavedSizeWidth = 32s
+            SavedSizeHeight = 36s
+          end
+        end
+      end
+      inherited pnLEDPreview: TfgPaintBox
+        Position.X = 128.500000000000000000
+        Position.Y = 235.000000000000000000
+        Size.Height = 190.000000000000000000
+        SavedSizeWidth = 200s
+        SavedSizeHeight = 190s
+      end
+      inherited FrameColorPanel1: TFrameColorPanel
+        Position.Y = 588.000000000000000000
+        Size.Width = 457.000000000000000000
+        Size.Height = 112.000000000000000000
+        Height = 112.000000000000000000
+        Width = 457.000000000000000000
+        SavedSizeWidth = 324s
+        SavedSizeHeight = 112s
+        inherited fgCardPanel1: TfgCardPanel
+          Padding.Bottom = 48.000000000000000000
+          Size.Width = 457.000000000000000000
+          Size.Height = 136.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          inherited cvColors: TfgCollectionView
+            Size.Width = 457.000000000000000000
+            SavedSizeWidth = 225s
+            SavedSizeHeight = 400s
+            inherited cvColors_Styles: TfgCollectionViewStyles
+              SavedSizeWidth = 225s
+              SavedSizeHeight = 88s
+              inherited cvColors_Style1: TfgCollectionViewStyle
+                SavedSizeWidth = 36s
+                SavedSizeHeight = 36s
+                inherited fgRectangle1: TfgRectangle
+                  SavedSizeWidth = 50s
+                  SavedSizeHeight = 50s
+                  StrokeColorDefaultName = 'Theme Dark/'
+                  FillColorDefaultName = 'Theme Dark/'
+                end
+              end
+            end
+          end
+        end
+      end
+    end
+    inline FragmentSettings1: TFragmentSettings
+      Padding.Bottom = 24.000000000000000000
+      Position.X = 1828.000000000000000000
+      RelativePosition.Left = 1828.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 457.000000000000000000
+      Size.Height = 700.000000000000000000
+      Height = 700.000000000000000000
+      Width = 457.000000000000000000
+      SavedSizeWidth = 457s
+      SavedSizeHeight = 700s
+      inherited lmSettings: TfgListMenu
+        Appearance.Divider.ColorName = 'Theme Dark\Outline'
+        Appearance.Primary.ColorName = 'Theme Dark\On Surface'
+        Appearance.Secondary.ColorName = 'Theme Dark\On Surface\Variant'
+        Appearance.Icon.ColorName = 'Theme Dark\On Surface\Variant'
+        SelectionColorName = 'Theme Dark\Secondary\Fixed\Dim'
+        Size.Width = 457.000000000000000000
+        Size.Height = 676.000000000000000000
+        SavedSizeWidth = 337s
+        SavedSizeHeight = 681s
+      end
+    end
+  end
+  inline BottomNavigation: TFrameBottomNavigation
+    AlignmentChildren.JustifyContent = SpaceAround
+    AlignmentChildren.AlignItems = FlexStart
+    Padding.Top = 12.000000000000000000
+    Padding.Bottom = 16.000000000000000000
+    PositionMode = Relative
+    Position.Y = 756.000000000000000000
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 456.000000000000000000
+    Size.Width = 457.000000000000000000
+    Size.Height = 80.000000000000000000
+    Constraints.MinHeight = 80.000000000000000000
+    Constraints.MaxHeight = 80.000000000000000000
+    Height = 80.000000000000000000
+    Width = 457.000000000000000000
+    SavedSizeWidth = 374s
+    SavedSizeHeight = 80s
+    inherited rBackground: TfgRectangle
+      Fill.ColorName = 'Theme Dark\Surface\Container'
+      Size.Width = 457.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+      StrokeColorDefaultName = 'Theme Dark/'
+      FillColorDefaultName = 'Theme Dark/'
+    end
+    inherited btnHome: TFrameNavigationBarButton
+      Position.X = 13.699999809265140000
+      Width = 63.999996185302730000
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 52s
+      inherited rActiveIndicator: TfgRectangle
+        Fill.ColorName = 'Theme Dark\Secondary\Container'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 32s
+        StrokeColorDefaultName = 'Theme Dark/'
+        FillColorDefaultName = 'Theme Dark/'
+      end
+      inherited imgIcon: TfgImage
+        TintColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 24s
+        SavedSizeHeight = 24s
+      end
+      inherited lLabel: TfgLabel
+        ColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 16s
+        ColorDefaultName = 'Theme Dark\Text\Text'
+      end
+    end
+    inherited btnEffects: TFrameNavigationBarButton
+      Position.X = 105.099998474121100000
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 52s
+      inherited rActiveIndicator: TfgRectangle
+        Fill.ColorName = 'Theme Dark\Secondary\Container'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 32s
+        StrokeColorDefaultName = 'Theme Dark/'
+        FillColorDefaultName = 'Theme Dark/'
+      end
+      inherited imgIcon: TfgImage
+        TintColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 24s
+        SavedSizeHeight = 24s
+      end
+      inherited lLabel: TfgLabel
+        ColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 16s
+        ColorDefaultName = 'Theme Dark\Text\Text'
+      end
+    end
+    inherited btnGames: TFrameNavigationBarButton
+      Position.X = 196.500000000000000000
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 52s
+      inherited rActiveIndicator: TfgRectangle
+        Fill.ColorName = 'Theme Dark\Secondary\Container'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 32s
+        StrokeColorDefaultName = 'Theme Dark/'
+        FillColorDefaultName = 'Theme Dark/'
+      end
+      inherited imgIcon: TfgImage
+        TintColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 24s
+        SavedSizeHeight = 24s
+      end
+      inherited lLabel: TfgLabel
+        ColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 16s
+        ColorDefaultName = 'Theme Dark\Text\Text'
+      end
+    end
+    inherited btnPaint: TFrameNavigationBarButton
+      Position.X = 287.899993896484400000
+      Width = 64.000000000000000000
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 52s
+      inherited rActiveIndicator: TfgRectangle
+        Fill.ColorName = 'Theme Dark\Secondary\Container'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 32s
+        StrokeColorDefaultName = 'Theme Dark/'
+        FillColorDefaultName = 'Theme Dark/'
+      end
+      inherited imgIcon: TfgImage
+        TintColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 24s
+        SavedSizeHeight = 24s
+      end
+      inherited lLabel: TfgLabel
+        ColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 16s
+        ColorDefaultName = 'Theme Dark\Text\Text'
+      end
+    end
+    inherited btnSettings: TFrameNavigationBarButton
+      Position.X = 379.299987792968800000
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 52s
+      inherited rActiveIndicator: TfgRectangle
+        Fill.ColorName = 'Theme Dark\Secondary\Container'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 32s
+        StrokeColorDefaultName = 'Theme Dark/'
+        FillColorDefaultName = 'Theme Dark/'
+      end
+      inherited imgIcon: TfgImage
+        TintColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 24s
+        SavedSizeHeight = 24s
+      end
+      inherited lLabel: TfgLabel
+        ColorName = 'Theme Dark\On Surface\Variant'
+        SavedSizeWidth = 64s
+        SavedSizeHeight = 16s
+        ColorDefaultName = 'Theme Dark\Text\Text'
+      end
+    end
+  end
+end

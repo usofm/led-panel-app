@@ -1,0 +1,188 @@
+object WidgetGames: TWidgetGames
+  AlignmentChildren.Direction = Column
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 448.000000000000000000
+  Size.Height = 200.000000000000000000
+  Constraints.MinHeight = 200.000000000000000000
+  Constraints.MaxHeight = 200.000000000000000000
+  Height = 200.000000000000000000
+  Width = 448.000000000000000000
+  SavedSizeWidth = 448s
+  SavedSizeHeight = 200s
+  object lGames: TfgLabel
+    Text = 'Games'
+    ColorName = 'Theme Light\On Surface'
+    Font.Family = 'Roboto Medium'
+    Font.Size = 22.000000000000000000
+    Font.Default = [Style]
+    PositionMode = Relative
+    Position.X = 8.000000000000000000
+    Position.Y = 16.000000000000000000
+    RelativePosition.Left = 72.000000000000000000
+    RelativePosition.Top = 64.000000000000000000
+    Size.Width = 432.000000000000000000
+    Size.Height = 28.000000000000000000
+    Margins.Left = 8.000000000000000000
+    Margins.Top = 16.000000000000000000
+    Margins.Right = 8.000000000000000000
+    Margins.Bottom = 8.000000000000000000
+    SavedSizeWidth = 82s
+    SavedSizeHeight = 28s
+    ColorDefaultName = 'Theme\Text\Text'
+  end
+  object btnViewAll: TfgButton
+    Kind = Text
+    Appearance.ContentPadding.Top = 0.000000000000000000
+    Appearance.ContentPadding.Bottom = 0.000000000000000000
+    Appearance.Text.Font.Family = 'Roboto Medium'
+    Appearance.Text.Font.Size = 14.000000000000000000
+    Appearance.Text.Font.Default = [Style]
+    CharCase = Normal
+    Text = 'View All'
+    TintColorName = 'Theme Light\Primary'
+    Position.X = 347.000000000000000000
+    Position.Y = 16.000000000000000000
+    RelativePosition.DefinedValues = [Top, Right]
+    RelativePosition.Top = 16.000000000000000000
+    RelativePosition.Right = 16.000000000000000000
+    Size.Width = 85.000000000000000000
+    Size.Height = 28.000000000000000000
+    Constraints.MinHeight = 28.000000000000000000
+    Constraints.MaxHeight = 28.000000000000000000
+    SavedSizeWidth = 85s
+    SavedSizeHeight = 28s
+  end
+  object sbGames: TfgHorizontalScrollBox
+    PositionMode = Relative
+    Position.Y = 52.000000000000000000
+    RelativePosition.Left = 256.000000000000000000
+    RelativePosition.Top = 280.000000000000000000
+    Size.Width = 448.000000000000000000
+    Size.Height = 146.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 146s
+    inline WidgetTetris: TWidgetGamePreview
+      Tag = 2
+      Alignment.FlexGrow = 1.000000000000000000
+      PositionMode = Relative
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 146.000000000000000000
+      Size.Height = 146.000000000000000000
+      Constraints.MinWidth = 146.000000000000000000
+      Constraints.MaxWidth = 146.000000000000000000
+      Constraints.MinHeight = 146.000000000000000000
+      Constraints.MaxHeight = 146.000000000000000000
+      HitTest = True
+      Height = 146.000000000000000000
+      Width = 146.000000000000000000
+      SavedSizeWidth = 201s
+      SavedSizeHeight = 146s
+      inherited cpBorder: TfgCardPanel
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+        inherited fgImage1: TfgImage
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+        end
+        inherited fgLottieImage1: TfgLottieImage
+          SavedSizeWidth = 105s
+          SavedSizeHeight = 129s
+        end
+      end
+    end
+    inline WidgetMaze: TWidgetGamePreview
+      PositionMode = Relative
+      Position.X = 146.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 146.000000000000000000
+      Size.Height = 146.000000000000000000
+      Constraints.MinWidth = 146.000000000000000000
+      Constraints.MaxWidth = 146.000000000000000000
+      Constraints.MinHeight = 146.000000000000000000
+      Constraints.MaxHeight = 146.000000000000000000
+      HitTest = True
+      Height = 146.000000000000000000
+      Width = 146.000000000000000000
+      SavedSizeWidth = 146s
+      SavedSizeHeight = 146s
+      inherited cpBorder: TfgCardPanel
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+        inherited fgImage1: TfgImage
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+        end
+        inherited fgLottieImage1: TfgLottieImage
+          AnimationName = 'Animations\Maze'
+          SavedSizeWidth = 105s
+          SavedSizeHeight = 129s
+        end
+      end
+    end
+    inline WidgetArcanoid: TWidgetGamePreview
+      Tag = 3
+      PositionMode = Relative
+      Position.X = 292.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 146.000000000000000000
+      Size.Height = 146.000000000000000000
+      Constraints.MinWidth = 146.000000000000000000
+      Constraints.MaxWidth = 146.000000000000000000
+      Constraints.MinHeight = 146.000000000000000000
+      Constraints.MaxHeight = 146.000000000000000000
+      HitTest = True
+      Height = 146.000000000000000000
+      Width = 146.000000000000000000
+      SavedSizeWidth = 146s
+      SavedSizeHeight = 146s
+      inherited cpBorder: TfgCardPanel
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+        inherited fgImage1: TfgImage
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+        end
+        inherited fgLottieImage1: TfgLottieImage
+          AnimationName = 'Animations\Arcanoid'
+          SavedSizeWidth = 105s
+          SavedSizeHeight = 129s
+        end
+      end
+    end
+    inline WidgetSnake: TWidgetGamePreview
+      Tag = 1
+      PositionMode = Relative
+      Position.X = 438.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 146.000000000000000000
+      Size.Height = 146.000000000000000000
+      Constraints.MinWidth = 146.000000000000000000
+      Constraints.MaxWidth = 146.000000000000000000
+      Constraints.MinHeight = 146.000000000000000000
+      Constraints.MaxHeight = 146.000000000000000000
+      HitTest = True
+      Height = 146.000000000000000000
+      Width = 146.000000000000000000
+      SavedSizeWidth = 146s
+      SavedSizeHeight = 146s
+      inherited cpBorder: TfgCardPanel
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+        inherited fgImage1: TfgImage
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+        end
+        inherited fgLottieImage1: TfgLottieImage
+          AnimationName = 'Animations\Snake'
+          SavedSizeWidth = 105s
+          SavedSizeHeight = 129s
+        end
+      end
+    end
+  end
+end

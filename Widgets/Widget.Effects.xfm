@@ -1,0 +1,118 @@
+object WidgetEffects: TWidgetEffects
+  AlignmentChildren.Direction = Column
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 453.000000000000000000
+  Size.Height = 198.000000000000000000
+  Constraints.MinHeight = 198.000000000000000000
+  Constraints.MaxHeight = 198.000000000000000000
+  Height = 198.000000000000000000
+  Width = 453.000000000000000000
+  SavedSizeWidth = 453s
+  SavedSizeHeight = 198s
+  object lTitle: TfgLabel
+    Text = 'Effects'
+    ColorName = 'Theme Light\On Surface'
+    Font.Family = 'Roboto Medium'
+    Font.Size = 22.000000000000000000
+    Font.Default = [Style]
+    PositionMode = Relative
+    Position.X = 8.000000000000000000
+    Position.Y = 16.000000000000000000
+    RelativePosition.Left = 72.000000000000000000
+    RelativePosition.Top = 64.000000000000000000
+    Size.Width = 437.000000000000000000
+    Size.Height = 28.000000000000000000
+    Margins.Left = 8.000000000000000000
+    Margins.Top = 16.000000000000000000
+    Margins.Right = 8.000000000000000000
+    Margins.Bottom = 8.000000000000000000
+    SavedSizeWidth = 400s
+    SavedSizeHeight = 28s
+    ColorDefaultName = 'Theme\Text\Text'
+  end
+  object btnViewAll: TfgButton
+    Kind = Text
+    Appearance.ContentPadding.Top = 0.000000000000000000
+    Appearance.ContentPadding.Bottom = 0.000000000000000000
+    Appearance.Text.Font.Family = 'Roboto Medium'
+    Appearance.Text.Font.Size = 14.000000000000000000
+    Appearance.Text.Font.Default = [Style]
+    CharCase = Normal
+    Text = 'View All'
+    TintColorName = 'Theme Light\Primary'
+    Position.X = 352.000000000000000000
+    Position.Y = 16.000000000000000000
+    RelativePosition.DefinedValues = [Top, Right]
+    RelativePosition.Top = 16.000000000000000000
+    RelativePosition.Right = 16.000000000000000000
+    Size.Width = 85.000000000000000000
+    Size.Height = 28.000000000000000000
+    Constraints.MinHeight = 28.000000000000000000
+    Constraints.MaxHeight = 28.000000000000000000
+    SavedSizeWidth = 85s
+    SavedSizeHeight = 28s
+  end
+  object cvRandomEffects: TfgCollectionView
+    Orientation = Horizontal
+    OnGetItemCount = cvRandomEffectsGetItemCount
+    OnBindItem = cvRandomEffectsBindItem
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    Position.Y = 52.000000000000000000
+    RelativePosition.Left = 120.000000000000000000
+    RelativePosition.Top = 200.000000000000000000
+    Size.Width = 453.000000000000000000
+    Size.Height = 146.000000000000000000
+    SavedSizeWidth = 200s
+    SavedSizeHeight = 146s
+    object cvRandomEffects_Styles: TfgCollectionViewStyles
+      SavedSizeWidth = 453s
+      SavedSizeHeight = 146s
+      object cvRandomEffects_Style1: TfgCollectionViewStyle
+        StyleName = 'Style-1'
+        Size.Width = 146.000000000000000000
+        Size.Height = 146.000000000000000000
+        HitTest = False
+        SavedSizeWidth = 146s
+        SavedSizeHeight = 146s
+        object cpBorder: TfgCardPanel
+          CornerRadius = 16.000000000000000000
+          Alignment.FlexGrow = 1.000000000000000000
+          Locked = True
+          Padding.Left = 8.000000000000000000
+          Padding.Top = 8.000000000000000000
+          Padding.Right = 8.000000000000000000
+          Padding.Bottom = 8.000000000000000000
+          PositionMode = Relative
+          Position.X = 8.000000000000000000
+          Position.Y = 8.000000000000000000
+          RelativePosition.Left = 136.000000000000000000
+          RelativePosition.Top = 96.000000000000000000
+          Size.Width = 130.000000000000000000
+          Size.Height = 130.000000000000000000
+          Margins.Left = 8.000000000000000000
+          Margins.Top = 8.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 8.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          object imgPreview: TfgImage
+            ImageName = 'Effects\19'
+            ImageMode = AspectFill
+            LookupName = 'preview'
+            RelativePosition.DefinedValues = [Left, Top, Right, Bottom]
+            RelativePosition.Left = 0.000000000000000000
+            RelativePosition.Top = 0.000000000000000000
+            RelativePosition.Right = 0.000000000000000000
+            RelativePosition.Bottom = 0.000000000000000000
+            Size.Width = 130.000000000000000000
+            Size.Height = 130.000000000000000000
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+          end
+        end
+      end
+    end
+  end
+end

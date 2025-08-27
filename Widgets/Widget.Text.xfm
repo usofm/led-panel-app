@@ -1,0 +1,37 @@
+inherited WidgetText: TWidgetText
+  AlignmentChildren.Direction = Column
+  SavedSizeWidth = 200s
+  SavedSizeHeight = 146s
+  inherited cpBorder: TfgCardPanel
+    AlignmentChildren.Direction = Column
+    Padding.Left = 16.000000000000000000
+    Padding.Top = 16.000000000000000000
+    Padding.Right = 16.000000000000000000
+    Padding.Bottom = 16.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    inherited swSwitch: TfgSwitch
+      SavedSizeWidth = 44s
+      SavedSizeHeight = 26s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    inherited fgLottieImage1: TfgLottieImage
+      AnimationName = 'Animations\Text'
+      Size.Width = 97.000000000000000000
+      SavedSizeWidth = 97s
+      SavedSizeHeight = 50s
+    end
+    inherited lDescription: TfgLabel
+      Text = 'Show running text line'
+      SavedSizeWidth = 145s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    inherited lTitle: TfgLabel
+      Text = 'Text'
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 23s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+end

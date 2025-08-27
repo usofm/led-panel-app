@@ -1,0 +1,185 @@
+object FragmentGames: TFragmentGames
+  AlignmentChildren.Direction = Column
+  AlignmentChildren.JustifyContent = Center
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 321.000000000000000000
+  Size.Height = 648.000000000000000000
+  Height = 648.000000000000000000
+  Width = 321.000000000000000000
+  SavedSizeWidth = 321s
+  SavedSizeHeight = 648s
+  object fgCollectionView1: TfgCollectionView
+    Orientation = Horizontal
+    SelectionOptions.Mode = SingleSelect
+    SelectionOptions.ColorName = 'Theme Light\Primary'
+    SelectionMode = SingleSelect
+    SelectionColorName = 'Theme Light\Primary'
+    OnGetItemCount = fgCollectionView1GetItemCount
+    OnBindItem = fgCollectionView1BindItem
+    RelativePosition.DefinedValues = [Left, Top, Right]
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    RelativePosition.Right = 0.000000000000000000
+    Size.Width = 321.000000000000000000
+    Size.Height = 143.000000000000000000
+    Margins.Bottom = 16.000000000000000000
+    SavedSizeWidth = 200s
+    SavedSizeHeight = 143s
+    object fgCollectionView1_Styles: TfgCollectionViewStyles
+      SavedSizeWidth = 334s
+      SavedSizeHeight = 161s
+      object fgCollectionView1_Style2: TfgCollectionViewStyle
+        StyleName = 'Style-1'
+        AlignmentChildren.Direction = Column
+        Size.Width = 120.000000000000000000
+        Size.Height = 143.000000000000000000
+        Constraints.MinWidth = 120.000000000000000000
+        Constraints.MaxWidth = 120.000000000000000000
+        HitTest = False
+        SavedSizeWidth = 120s
+        SavedSizeHeight = 143s
+        object fgCardPanel1: TfgCardPanel
+          CornerRadius = 12.000000000000000000
+          Alignment.FlexGrow = 1.000000000000000000
+          PositionMode = Relative
+          Position.X = 8.000000000000000000
+          Position.Y = 8.000000000000000000
+          RelativePosition.Left = 8.000000000000000000
+          RelativePosition.Top = 8.000000000000000000
+          Size.Width = 104.000000000000000000
+          Size.Height = 104.000000000000000000
+          Margins.Left = 8.000000000000000000
+          Margins.Top = 8.000000000000000000
+          Margins.Right = 8.000000000000000000
+          Margins.Bottom = 8.000000000000000000
+          SavedSizeWidth = 73s
+          SavedSizeHeight = 73s
+          object fgImage1: TfgImage
+            ImageMode = AspectFill
+            Alignment.FlexGrow = 1.000000000000000000
+            LookupName = 'preview'
+            PositionMode = Relative
+            RelativePosition.Left = 16.000000000000000000
+            RelativePosition.Top = 16.000000000000000000
+            Size.Width = 104.000000000000000000
+            Size.Height = 104.000000000000000000
+            SavedSizeWidth = 50s
+            SavedSizeHeight = 50s
+          end
+        end
+        object fgLabel1: TfgLabel
+          Text = 'Title'
+          ColorName = 'Theme Light\On Surface'
+          HorzAlign = Center
+          LookupName = 'title'
+          PositionMode = Relative
+          Position.X = 8.000000000000000000
+          Position.Y = 120.000000000000000000
+          RelativePosition.Left = 16.000000000000000000
+          RelativePosition.Top = 72.000000000000000000
+          Size.Width = 104.000000000000000000
+          Size.Height = 23.000000000000000000
+          Margins.Left = 8.000000000000000000
+          Margins.Right = 8.000000000000000000
+          SavedSizeWidth = 82s
+          SavedSizeHeight = 23s
+          ColorDefaultName = 'Theme\Text\Text'
+        end
+      end
+    end
+  end
+  object fgLayout1: TfgLayout
+    AlignmentChildren.Direction = Column
+    Alignment.AlignSelf = Center
+    PositionMode = Relative
+    Position.X = 10.500000000000000000
+    Position.Y = 174.000000000000000000
+    RelativePosition.Left = 8.000000000000000000
+    RelativePosition.Top = 152.000000000000000000
+    Size.Width = 300.000000000000000000
+    Size.Height = 300.000000000000000000
+    SavedSizeWidth = 300s
+    SavedSizeHeight = 300s
+    object btnUp: TfgButton
+      Kind = Contained
+      Appearance.Icon.Location = Center
+      Appearance.Border.CornerRadius = 24.000000000000000000
+      IconName = 'Controls\Up'
+      TintColorName = 'Theme Light\Inverse\On Surface'
+      Alignment.AlignSelf = Center
+      PositionMode = Relative
+      Position.X = 100.000000000000000000
+      RelativePosition.Left = 88.000000000000000000
+      RelativePosition.Top = 8.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 100.000000000000000000
+      OnTap = btnUpTap
+      SavedSizeWidth = 100s
+      SavedSizeHeight = 100s
+    end
+    object fgLayout2: TfgLayout
+      AlignmentChildren.JustifyContent = SpaceBetween
+      PositionMode = Relative
+      Position.Y = 100.000000000000000000
+      RelativePosition.Left = 64.000000000000000000
+      RelativePosition.Top = 160.000000000000000000
+      Size.Width = 300.000000000000000000
+      Size.Height = 100.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 100s
+      object btnLeft: TfgButton
+        Kind = Contained
+        Appearance.Icon.Location = Center
+        Appearance.Border.CornerRadius = 24.000000000000000000
+        IconName = 'Controls\Left'
+        TintColorName = 'Theme Light\Inverse\On Surface'
+        Alignment.AlignSelf = Center
+        PositionMode = Relative
+        RelativePosition.Left = 88.000000000000000000
+        RelativePosition.Top = 8.000000000000000000
+        Size.Width = 100.000000000000000000
+        Size.Height = 100.000000000000000000
+        OnTap = btnLeftTap
+        SavedSizeWidth = 100s
+        SavedSizeHeight = 100s
+      end
+      object btnRight: TfgButton
+        Kind = Contained
+        Appearance.Icon.Location = Center
+        Appearance.Border.CornerRadius = 24.000000000000000000
+        Text = 'fgButton1'
+        IconName = 'Controls\Right'
+        TintColorName = 'Theme Light\Inverse\On Surface'
+        Alignment.AlignSelf = Center
+        PositionMode = Relative
+        Position.X = 200.000000000000000000
+        RelativePosition.Left = 88.000000000000000000
+        RelativePosition.Top = 8.000000000000000000
+        Size.Width = 100.000000000000000000
+        Size.Height = 100.000000000000000000
+        OnTap = btnRightTap
+        SavedSizeWidth = 100s
+        SavedSizeHeight = 100s
+      end
+    end
+    object btnDown: TfgButton
+      Kind = Contained
+      Appearance.Icon.Location = Center
+      Appearance.Border.CornerRadius = 24.000000000000000000
+      IconName = 'Controls\Down'
+      TintColorName = 'Theme Light\Inverse\On Surface'
+      Alignment.AlignSelf = Center
+      PositionMode = Relative
+      Position.X = 100.000000000000000000
+      Position.Y = 200.000000000000000000
+      RelativePosition.Left = 88.000000000000000000
+      RelativePosition.Top = 8.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 100.000000000000000000
+      OnTap = btnDownTap
+      SavedSizeWidth = 100s
+      SavedSizeHeight = 100s
+    end
+  end
+end

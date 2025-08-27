@@ -1,0 +1,46 @@
+inherited WidgetGamePreview: TWidgetGamePreview
+  Size.Width = 146.000000000000000000
+  Size.Height = 146.000000000000000000
+  Constraints.MinWidth = 146.000000000000000000
+  Constraints.MaxWidth = 146.000000000000000000
+  Constraints.MinHeight = 146.000000000000000000
+  Constraints.MaxHeight = 146.000000000000000000
+  HitTest = True
+  Height = 146.000000000000000000
+  Width = 146.000000000000000000
+  SavedSizeWidth = 146s
+  SavedSizeHeight = 146s
+  inherited cpBorder: TfgCardPanel
+    BackgroundColorName = 'Theme Light\Surface\Variant'
+    Size.Width = 130.000000000000000000
+    Size.Height = 130.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    object fgImage1: TfgImage
+      ImageName = 'Backgrounds\01'
+      ImageMode = AspectFill
+      RelativePosition.DefinedValues = [Left, Top, Right, Bottom]
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      RelativePosition.Right = 0.000000000000000000
+      RelativePosition.Bottom = 0.000000000000000000
+      Size.Width = 130.000000000000000000
+      Size.Height = 130.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+    end
+    object fgLottieImage1: TfgLottieImage
+      AnimationName = 'Animations\Tetris'
+      Alignment.FlexGrow = 1.000000000000000000
+      PositionMode = Relative
+      Position.X = 8.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 80.000000000000000000
+      RelativePosition.Top = 24.000000000000000000
+      Size.Width = 114.000000000000000000
+      Size.Height = 114.000000000000000000
+      SavedSizeWidth = 105s
+      SavedSizeHeight = 129s
+    end
+  end
+end

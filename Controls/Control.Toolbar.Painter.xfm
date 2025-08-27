@@ -1,0 +1,162 @@
+object FramePainterToolbar: TFramePainterToolbar
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 320.000000000000000000
+  Size.Height = 64.000000000000000000
+  Constraints.MinHeight = 64.000000000000000000
+  Constraints.MaxHeight = 64.000000000000000000
+  Height = 64.000000000000000000
+  Width = 320.000000000000000000
+  SavedSizeWidth = 320s
+  SavedSizeHeight = 64s
+  object cpBorder: TfgCardPanel
+    CornerRadius = 24.000000000000000000
+    Elevation = 0.000000000000000000
+    Alignment.FlexGrow = 1.000000000000000000
+    Padding.Left = 12.000000000000000000
+    Padding.Top = 8.000000000000000000
+    Padding.Right = 12.000000000000000000
+    Padding.Bottom = 8.000000000000000000
+    PositionMode = Relative
+    Position.X = 8.000000000000000000
+    Position.Y = 8.000000000000000000
+    RelativePosition.Left = 136.000000000000000000
+    RelativePosition.Top = 96.000000000000000000
+    Size.Width = 304.000000000000000000
+    Size.Height = 48.000000000000000000
+    Margins.Left = 8.000000000000000000
+    Margins.Top = 8.000000000000000000
+    Margins.Right = 8.000000000000000000
+    Margins.Bottom = 8.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    object btnPencil: TfgButton
+      Kind = Outlined
+      Appearance.ContentPadding.Left = 0.000000000000000000
+      Appearance.ContentPadding.Top = 0.000000000000000000
+      Appearance.ContentPadding.Right = 0.000000000000000000
+      Appearance.ContentPadding.Bottom = 0.000000000000000000
+      Appearance.Icon.Location = Center
+      Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+      Appearance.Border.CornerRadius = 16.000000000000000000
+      Appearance.Border.ColorName = 'Theme Light\Outline'
+      Text = 'btnPencil'
+      IconName = 'Painter\Icons\Pencil'
+      PositionMode = Relative
+      Position.X = 12.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 104.000000000000000000
+      RelativePosition.Top = 16.000000000000000000
+      Size.Width = 32.000000000000000000
+      Size.Height = 32.000000000000000000
+      Margins.Right = 8.000000000000000000
+      SavedSizeWidth = 32s
+      SavedSizeHeight = 36s
+    end
+    object btnEraser: TfgButton
+      Kind = Outlined
+      Appearance.ContentPadding.Left = 0.000000000000000000
+      Appearance.ContentPadding.Top = 0.000000000000000000
+      Appearance.ContentPadding.Right = 0.000000000000000000
+      Appearance.ContentPadding.Bottom = 0.000000000000000000
+      Appearance.Icon.Location = Center
+      Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+      Appearance.Border.CornerRadius = 16.000000000000000000
+      Appearance.Border.ColorName = 'Theme Light\Outline'
+      Text = 'btnEraser'
+      IconName = 'Painter\Icons\Eraser'
+      PositionMode = Relative
+      Position.X = 52.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 104.000000000000000000
+      RelativePosition.Top = 16.000000000000000000
+      Size.Width = 32.000000000000000000
+      Size.Height = 32.000000000000000000
+      Margins.Right = 8.000000000000000000
+      SavedSizeWidth = 32s
+      SavedSizeHeight = 36s
+    end
+    object btnClear: TfgButton
+      Kind = Outlined
+      Appearance.ContentPadding.Left = 0.000000000000000000
+      Appearance.ContentPadding.Top = 0.000000000000000000
+      Appearance.ContentPadding.Right = 0.000000000000000000
+      Appearance.ContentPadding.Bottom = 0.000000000000000000
+      Appearance.Icon.Location = Center
+      Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+      Appearance.Border.CornerRadius = 16.000000000000000000
+      Appearance.Border.ColorName = 'Theme Light\Outline'
+      Text = 'btnClear'
+      IconName = 'Painter\Icons\Clear'
+      PositionMode = Relative
+      Position.X = 92.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 104.000000000000000000
+      RelativePosition.Top = 16.000000000000000000
+      Size.Width = 32.000000000000000000
+      Size.Height = 32.000000000000000000
+      Margins.Right = 8.000000000000000000
+      SavedSizeWidth = 32s
+      SavedSizeHeight = 36s
+    end
+    object fgSpacer1: TfgSpacer
+      Alignment.AlignSelf = Stretch
+      Alignment.FlexGrow = 1.000000000000000000
+      PositionMode = Relative
+      Position.X = 132.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 32.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+    end
+    object btnDownload: TfgButton
+      Kind = Outlined
+      Appearance.ContentPadding.Left = 0.000000000000000000
+      Appearance.ContentPadding.Top = 0.000000000000000000
+      Appearance.ContentPadding.Right = 0.000000000000000000
+      Appearance.ContentPadding.Bottom = 0.000000000000000000
+      Appearance.Icon.Location = Center
+      Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+      Appearance.Border.CornerRadius = 16.000000000000000000
+      Appearance.Border.ColorName = 'Theme Light\Outline'
+      Text = 'btnDownload'
+      IconName = 'Painter\Icons\Download'
+      PositionMode = Relative
+      Position.X = 220.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 104.000000000000000000
+      RelativePosition.Top = 16.000000000000000000
+      Size.Width = 32.000000000000000000
+      Size.Height = 32.000000000000000000
+      Margins.Left = 8.000000000000000000
+      SavedSizeWidth = 32s
+      SavedSizeHeight = 36s
+    end
+    object btnOpen: TfgButton
+      Kind = Outlined
+      Appearance.ContentPadding.Left = 0.000000000000000000
+      Appearance.ContentPadding.Top = 0.000000000000000000
+      Appearance.ContentPadding.Right = 0.000000000000000000
+      Appearance.ContentPadding.Bottom = 0.000000000000000000
+      Appearance.Icon.Location = Center
+      Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+      Appearance.Border.CornerRadius = 16.000000000000000000
+      Appearance.Border.ColorName = 'Theme Light\Outline'
+      Text = 'btnOpen'
+      IconName = 'Painter\Icons\Open'
+      PositionMode = Relative
+      Position.X = 260.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 104.000000000000000000
+      RelativePosition.Top = 16.000000000000000000
+      Size.Width = 32.000000000000000000
+      Size.Height = 32.000000000000000000
+      Margins.Left = 8.000000000000000000
+      SavedSizeWidth = 32s
+      SavedSizeHeight = 36s
+    end
+  end
+end

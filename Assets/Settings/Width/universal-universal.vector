@@ -1,0 +1,20 @@
+{
+    "width": 24.0,
+    "height": 24.0,
+    "viewportWidth": 960.0,
+    "viewportHeight": 960.0,
+    "viewportX": 0.0,
+    "viewportY": -960.0,
+    "commands": [
+        {
+            "command": 1
+        },
+        {
+            "command": 0,
+            "path": "M280-320 120-480l160-160 57 56-64 64h414l-63-64 56-56 160 160-160 160-56-56 63-64H273l63 64-56 56Z"
+        },
+        {
+            "command": 2
+        }
+    ]
+}

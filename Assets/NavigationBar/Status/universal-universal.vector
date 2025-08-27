@@ -1,0 +1,34 @@
+{
+    "width": 24.0,
+    "height": 24.0,
+    "viewportWidth": 24.0,
+    "viewportHeight": 24.0,
+    "viewportX": 0.0,
+    "viewportY": 0.0,
+    "commands": [
+        {
+            "command": 1
+        },
+        {
+            "command": 5,
+            "fillColor": "#00000000"
+        },
+        {
+            "command": 0,
+            "path": "M24 24H0V0h24v24z"
+        },
+        {
+            "command": 2
+        },
+        {
+            "command": 1
+        },
+        {
+            "command": 0,
+            "path": "M12,12m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"
+        },
+        {
+            "command": 2
+        }
+    ]
+}

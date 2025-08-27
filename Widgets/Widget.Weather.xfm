@@ -1,0 +1,37 @@
+inherited WidgetWeather: TWidgetWeather
+  SavedSizeWidth = 200s
+  SavedSizeHeight = 146s
+  inherited cpBorder: TfgCardPanel
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    inherited swSwitch: TfgSwitch
+      SavedSizeWidth = 44s
+      SavedSizeHeight = 26s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    inherited fgLottieImage1: TfgLottieImage
+      AnimationName = 'Animations\Weather'
+      ImageMode = AspectFill
+      Position.X = -16.000000000000000000
+      Position.Y = -24.000000000000000000
+      RelativePosition.Left = -16.000000000000000000
+      RelativePosition.Top = -24.000000000000000000
+      Size.Width = 121.000000000000000000
+      Size.Height = 121.000000000000000000
+      SavedSizeWidth = 121s
+      SavedSizeHeight = 121s
+    end
+    inherited lDescription: TfgLabel
+      Text = 'Showin weather in current location'
+      SavedSizeWidth = 145s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    inherited lTitle: TfgLabel
+      Text = 'Weather'
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 23s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+end

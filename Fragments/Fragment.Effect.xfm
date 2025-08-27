@@ -1,0 +1,124 @@
+object FragmentEffect: TFragmentEffect
+  AlignmentChildren.Direction = Column
+  Padding.Bottom = 16.000000000000000000
+  BackgroundName = 'Theme Light\Surface'
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 328.000000000000000000
+  Size.Height = 529.000000000000000000
+  Height = 529.000000000000000000
+  Width = 328.000000000000000000
+  SavedSizeWidth = 328s
+  SavedSizeHeight = 529s
+  object vplEffectsPreview: TfgVirtualPagerLayout
+    OnGetPageCount = vplEffectsPreviewGetPageCount
+    OnLoadPage = vplEffectsPreviewLoadPage
+    OnUnloadPage = vplEffectsPreviewUnloadPage
+    OnChanged = vplEffectsPreviewChanged
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    RelativePosition.Left = 120.000000000000000000
+    RelativePosition.Top = 232.000000000000000000
+    Size.Width = 328.000000000000000000
+    Size.Height = 399.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 345s
+  end
+  object lEffectName: TfgLabel
+    Text = 'Effect Name'
+    ColorName = 'Theme Light\On Surface'
+    Font.Family = 'Roboto Medium'
+    Font.Size = 22.000000000000000000
+    Font.Default = [Style]
+    HorzAlign = Center
+    PositionMode = Relative
+    Position.X = 8.000000000000000000
+    Position.Y = 415.000000000000000000
+    RelativePosition.Left = 136.000000000000000000
+    RelativePosition.Top = 272.000000000000000000
+    Size.Width = 312.000000000000000000
+    Size.Height = 28.000000000000000000
+    Margins.Left = 8.000000000000000000
+    Margins.Top = 16.000000000000000000
+    Margins.Right = 8.000000000000000000
+    Margins.Bottom = 16.000000000000000000
+    SavedSizeWidth = 82s
+    SavedSizeHeight = 28s
+    ColorDefaultName = 'Theme\Text\Text'
+  end
+  object lFooter: TfgLayout
+    AlignmentChildren.JustifyContent = SpaceBetween
+    PositionMode = Relative
+    Position.X = 8.000000000000000000
+    Position.Y = 459.000000000000000000
+    RelativePosition.Left = 160.000000000000000000
+    RelativePosition.Top = 472.000000000000000000
+    Size.Width = 312.000000000000000000
+    Size.Height = 54.000000000000000000
+    Margins.Left = 8.000000000000000000
+    Margins.Right = 8.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 54s
+    object btnFavourites: TfgButton
+      Kind = Text
+      Appearance.Icon.Size.Width = 16.000000000000000000
+      Appearance.Icon.Size.Height = 16.000000000000000000
+      Appearance.Icon.Location = Top
+      Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+      Appearance.Text.FontColorName = 'Theme Light\On Surface'
+      CharCase = FirstCapitalLetter
+      Text = 'Favourites'
+      IconName = 'Controls\Dislike'
+      TintColorName = 'Theme Light\Primary'
+      PositionMode = Relative
+      RelativePosition.Left = 120.000000000000000000
+      RelativePosition.Top = 8.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 54.000000000000000000
+      SavedSizeWidth = 100s
+      SavedSizeHeight = 36s
+    end
+    object btnSettings: TfgButton
+      Kind = Text
+      Appearance.Icon.Size.Width = 16.000000000000000000
+      Appearance.Icon.Size.Height = 16.000000000000000000
+      Appearance.Icon.Location = Top
+      Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+      Appearance.Text.FontColorName = 'Theme Light\On Surface'
+      CharCase = FirstCapitalLetter
+      Text = 'Settings'
+      IconName = 'Controls\Edit'
+      TintColorName = 'Theme Light\Primary'
+      PositionMode = Relative
+      Position.X = 106.000000000000000000
+      RelativePosition.Left = 8.000000000000000000
+      RelativePosition.Top = 8.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 54.000000000000000000
+      OnTap = btnSettingsTap
+      SavedSizeWidth = 100s
+      SavedSizeHeight = 36s
+    end
+    object btnApply: TfgButton
+      Kind = Text
+      Appearance.Icon.Size.Width = 16.000000000000000000
+      Appearance.Icon.Size.Height = 16.000000000000000000
+      Appearance.Icon.Location = Top
+      Appearance.Icon.ColorName = 'Theme Light\On Surface\Variant'
+      Appearance.Text.FontColorName = 'Theme Light\On Surface'
+      CharCase = FirstCapitalLetter
+      Text = 'Apply'
+      IconName = 'Controls\Apply'
+      TintColorName = 'Theme Light\Primary'
+      PositionMode = Relative
+      Position.X = 212.000000000000000000
+      RelativePosition.Left = 16.000000000000000000
+      RelativePosition.Top = 16.000000000000000000
+      Size.Width = 100.000000000000000000
+      Size.Height = 54.000000000000000000
+      OnTap = btnApplyTap
+      SavedSizeWidth = 100s
+      SavedSizeHeight = 36s
+    end
+  end
+end

@@ -1,0 +1,30 @@
+inherited WidgetCardWithTitle: TWidgetCardWithTitle
+  SavedSizeWidth = 287s
+  SavedSizeHeight = 184s
+  inherited cpBorder: TfgCardPanel
+    AlignmentChildren.Direction = Column
+    Padding.Left = 16.000000000000000000
+    Padding.Top = 16.000000000000000000
+    Padding.Right = 16.000000000000000000
+    Padding.Bottom = 16.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    object lTitle: TfgLabel
+      Text = 'Title'
+      Font.Family = 'Roboto Medium'
+      Font.Size = 16.000000000000000000
+      Font.Default = [Style]
+      LineSpacing = 28.000000000000000000
+      PositionMode = Relative
+      Position.X = 16.000000000000000000
+      Position.Y = 16.000000000000000000
+      RelativePosition.Left = 96.000000000000000000
+      RelativePosition.Top = 72.000000000000000000
+      Size.Width = 239.000000000000000000
+      Size.Height = 28.000000000000000000
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 28s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+end

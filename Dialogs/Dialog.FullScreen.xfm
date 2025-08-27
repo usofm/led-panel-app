@@ -1,0 +1,99 @@
+object DialogFullScreen: TDialogFullScreen
+  ThemeName = 'Theme Dark'
+  AlignmentChildren.AlignItems = Center
+  BackgroundName = 'Theme Dark\Surface\Container'
+  Size.Width = 368.000000000000000000
+  Size.Height = 600.000000000000000000
+  SavedSizeWidth = 368s
+  SavedSizeHeight = 600s
+  object lHeader: TfgLayout
+    Padding.Left = 16.000000000000000000
+    Padding.Right = 16.000000000000000000
+    Alignment.AlignSelf = Stretch
+    PositionMode = Relative
+    Position.Y = 24.000000000000000000
+    RelativePosition.Left = 152.000000000000000000
+    RelativePosition.Top = 296.000000000000000000
+    Size.Width = 368.000000000000000000
+    Size.Height = 56.000000000000000000
+    Margins.Top = 24.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 56s
+    object btnClose: TfgButton
+      Kind = Text
+      Appearance.Icon.Location = Center
+      Appearance.Icon.ColorName = 'Theme Dark\On Surface'
+      Text = 'btnClose'
+      IconName = 'Controls\Close'
+      TintColorName = 'Theme Dark\Primary'
+      Alignment.AlignSelf = Center
+      PositionMode = Relative
+      Position.X = 16.000000000000000000
+      Position.Y = 16.000000000000000000
+      RelativePosition.Left = 120.000000000000000000
+      RelativePosition.Top = 8.000000000000000000
+      Size.Width = 24.000000000000000000
+      Size.Height = 24.000000000000000000
+      Margins.Right = 16.000000000000000000
+      OnTap = btnCloseTap
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    object lTitle: TfgLabel
+      Text = 'Full-screen dialog title'
+      ColorName = 'Theme Dark\On Surface'
+      Font.Family = 'Roboto'
+      Font.Size = 22.000000000000000000
+      Font.Default = [Style]
+      LineSpacing = 28.000000000000000000
+      Alignment.FlexGrow = 1.000000000000000000
+      PositionMode = Relative
+      Position.X = 56.000000000000000000
+      RelativePosition.Left = 16.000000000000000000
+      RelativePosition.Top = 8.000000000000000000
+      Size.Width = 221.000000000000000000
+      Size.Height = 56.000000000000000000
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 23s
+      ColorDefaultName = 'Theme Dark\Text\Text'
+    end
+    object btnApply: TfgButton
+      Kind = Text
+      Appearance.Text.Font.Family = 'Roboto Medium'
+      Appearance.Text.Font.Size = 14.000000000000000000
+      Appearance.Text.Font.Default = [Style]
+      CharCase = FirstCapitalLetter
+      Text = 'Save'
+      TintColorName = 'Theme Dark\Primary'
+      Alignment.AlignSelf = Center
+      PositionMode = Relative
+      Position.X = 277.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = -16.000000000000000000
+      RelativePosition.Top = -8.000000000000000000
+      Size.Width = 75.000000000000000000
+      Size.Height = 40.000000000000000000
+      Constraints.MinHeight = 40.000000000000000000
+      Constraints.MaxHeight = 40.000000000000000000
+      OnTap = btnApplyTap
+      SavedSizeWidth = 75s
+      SavedSizeHeight = 40s
+    end
+  end
+  object lContent: TfgLayout
+    AlignmentChildren.Direction = Column
+    Padding.Left = 24.000000000000000000
+    Padding.Top = 24.000000000000000000
+    Padding.Right = 24.000000000000000000
+    Alignment.AlignSelf = Stretch
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    Position.Y = 80.000000000000000000
+    RelativePosition.Left = 152.000000000000000000
+    RelativePosition.Top = 296.000000000000000000
+    Size.Width = 368.000000000000000000
+    Size.Height = 520.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+  end
+end

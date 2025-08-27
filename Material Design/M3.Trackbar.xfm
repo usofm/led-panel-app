@@ -1,0 +1,75 @@
+object FrameTrackBar: TFrameTrackBar
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 320.000000000000000000
+  Size.Height = 32.000000000000000000
+  Constraints.MaxHeight = 32.000000000000000000
+  Height = 32.000000000000000000
+  Width = 320.000000000000000000
+  SavedSizeWidth = 320s
+  SavedSizeHeight = 32s
+  object rBackground: TfgRectangle
+    Corners.RadiusX = 16.000000000000000000
+    Corners.RadiusY = 16.000000000000000000
+    Fill.Color = x10000000
+    Fill.ColorName = 'Theme Dark\On Primary\Container'
+    Stroke.Kind = None
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    RelativePosition.DefinedValues = [Left, Top, Right, Bottom]
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    RelativePosition.Right = 0.000000000000000000
+    RelativePosition.Bottom = 0.000000000000000000
+    Size.Width = 320.000000000000000000
+    Size.Height = 32.000000000000000000
+    HitTest = True
+    OnTouch = rBackgroundTouch
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    StrokeColorDefaultName = 'Theme/'
+    FillColorDefaultName = 'Theme/'
+  end
+  object lTrack: TfgLayout
+    RelativePosition.DefinedValues = [Left, Top, Bottom]
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    RelativePosition.Bottom = 0.000000000000000000
+    Size.Width = 129.000000000000000000
+    Size.Height = 32.000000000000000000
+    Constraints.MinWidth = 32.000000000000000000
+    SavedSizeWidth = 129s
+    SavedSizeHeight = 50s
+    object rThumb: TfgRectangle
+      Corners.RadiusX = 16.000000000000000000
+      Corners.RadiusY = 16.000000000000000000
+      Fill.Color = xAA000000
+      Fill.ColorName = 'Theme Light\Primary'
+      Stroke.Kind = None
+      Alignment.FlexGrow = 1.000000000000000000
+      PositionMode = Relative
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 129.000000000000000000
+      Size.Height = 32.000000000000000000
+      SavedSizeWidth = 73s
+      SavedSizeHeight = 50s
+      StrokeColorDefaultName = 'Theme/'
+      FillColorDefaultName = 'Theme/'
+    end
+    object imgIcon: TfgImage
+      TintColorName = 'Theme Light\On Primary'
+      Locked = True
+      Position.X = 101.000000000000000000
+      Position.Y = 4.000000000000000000
+      RelativePosition.DefinedValues = [Top, Right, Bottom]
+      RelativePosition.Top = 4.000000000000000000
+      RelativePosition.Right = 4.000000000000000000
+      RelativePosition.Bottom = 4.000000000000000000
+      Size.Width = 24.000000000000000000
+      Size.Height = 24.000000000000000000
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 32s
+    end
+  end
+end

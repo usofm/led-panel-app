@@ -1,0 +1,128 @@
+object FragmentPainter: TFragmentPainter
+  AlignmentChildren.Direction = Column
+  AlignmentChildren.JustifyContent = SpaceBetween
+  BackgroundName = 'Painter\Background'
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 414.000000000000000000
+  Size.Height = 683.000000000000000000
+  Height = 683.000000000000000000
+  Width = 414.000000000000000000
+  OnResized = fgFrameResized
+  SavedSizeWidth = 414s
+  SavedSizeHeight = 683s
+  inline FramePainterToolbar1: TFramePainterToolbar
+    PositionMode = Relative
+    Position.X = 8.000000000000000000
+    Position.Y = 8.000000000000000000
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    Size.Width = 398.000000000000000000
+    Size.Height = 64.000000000000000000
+    Constraints.MinHeight = 64.000000000000000000
+    Constraints.MaxHeight = 64.000000000000000000
+    Margins.Left = 8.000000000000000000
+    Margins.Top = 8.000000000000000000
+    Margins.Right = 8.000000000000000000
+    Height = 64.000000000000000000
+    Width = 398.000000000000000000
+    SavedSizeWidth = 320s
+    SavedSizeHeight = 64s
+    inherited cpBorder: TfgCardPanel
+      Size.Width = 382.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+      inherited btnPencil: TfgButton
+        OnTap = FramePainterToolbar1btnPencilTap
+        SavedSizeWidth = 32s
+        SavedSizeHeight = 36s
+      end
+      inherited btnEraser: TfgButton
+        OnTap = FramePainterToolbar1btnEraserTap
+        SavedSizeWidth = 32s
+        SavedSizeHeight = 36s
+      end
+      inherited btnClear: TfgButton
+        OnTap = FramePainterToolbar1btnClearTap
+        SavedSizeWidth = 32s
+        SavedSizeHeight = 36s
+      end
+      inherited fgSpacer1: TfgSpacer
+        Size.Width = 158.000000000000000000
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+      end
+      inherited btnDownload: TfgButton
+        Position.X = 298.000000000000000000
+        OnTap = FramePainterToolbar1btnDownloadTap
+        SavedSizeWidth = 32s
+        SavedSizeHeight = 36s
+      end
+      inherited btnOpen: TfgButton
+        Position.X = 338.000000000000000000
+        OnTap = FramePainterToolbar1btnOpenTap
+        SavedSizeWidth = 32s
+        SavedSizeHeight = 36s
+      end
+    end
+  end
+  object pnLEDPreview: TfgPaintBox
+    Alignment.AlignSelf = Center
+    PositionMode = Relative
+    Position.X = 107.000000000000000000
+    Position.Y = 219.500000000000000000
+    RelativePosition.Left = 152.000000000000000000
+    RelativePosition.Top = 296.000000000000000000
+    Size.Width = 200.000000000000000000
+    Size.Height = 228.000000000000000000
+    HitTest = True
+    OnResized = pnLEDPreviewResized
+    OnPaint = pnLEDPreviewPaint
+    OnTouch = pnLEDPreviewTouch
+    SavedSizeWidth = 200s
+    SavedSizeHeight = 228s
+  end
+  inline FrameColorPanel1: TFrameColorPanel
+    PositionMode = Relative
+    Position.Y = 595.000000000000000000
+    RelativePosition.DefinedValues = [Left, Right, Bottom]
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Right = 0.000000000000000000
+    RelativePosition.Bottom = 0.000000000000000000
+    Size.Width = 414.000000000000000000
+    Size.Height = 88.000000000000000000
+    Height = 88.000000000000000000
+    Width = 414.000000000000000000
+    SavedSizeWidth = 324s
+    SavedSizeHeight = 88s
+    inherited fgCardPanel1: TfgCardPanel
+      CornerRadius = 24.000000000000000000
+      Padding.Bottom = 24.000000000000000000
+      Size.Width = 414.000000000000000000
+      Size.Height = 112.000000000000000000
+      Margins.Bottom = -24.000000000000000000
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+      inherited cvColors: TfgCollectionView
+        RelativePosition.DefinedValues = []
+        Size.Width = 414.000000000000000000
+        SavedSizeWidth = 225s
+        SavedSizeHeight = 400s
+        inherited cvColors_Styles: TfgCollectionViewStyles
+          SavedSizeWidth = 225s
+          SavedSizeHeight = 88s
+          inherited cvColors_Style1: TfgCollectionViewStyle
+            SavedSizeWidth = 36s
+            SavedSizeHeight = 36s
+            inherited fgRectangle1: TfgRectangle
+              SavedSizeWidth = 50s
+              SavedSizeHeight = 50s
+              StrokeColorDefaultName = 'Theme/'
+              FillColorDefaultName = 'Theme/'
+            end
+          end
+        end
+      end
+    end
+  end
+end

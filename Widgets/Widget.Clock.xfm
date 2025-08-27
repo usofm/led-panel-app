@@ -1,0 +1,37 @@
+inherited WidgetQuickClock: TWidgetQuickClock
+  Size.Width = 220.000000000000000000
+  Constraints.MaxWidth = 220.000000000000000000
+  Width = 220.000000000000000000
+  SavedSizeWidth = 220s
+  SavedSizeHeight = 146s
+  inherited cpBorder: TfgCardPanel
+    Size.Width = 204.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    inherited swSwitch: TfgSwitch
+      Position.X = 144.000000000000000000
+      SavedSizeWidth = 44s
+      SavedSizeHeight = 26s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    inherited fgLottieImage1: TfgLottieImage
+      AnimationName = 'Animations\Clock'
+      SavedSizeWidth = 50s
+      SavedSizeHeight = 50s
+    end
+    inherited lDescription: TfgLabel
+      Text = 'Showing clock over the effects.'
+      RelativePosition.Right = 36.000000000000000000
+      SavedSizeWidth = 145s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+    inherited lTitle: TfgLabel
+      Text = 'Clock'
+      RelativePosition.Right = 36.000000000000000000
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 23s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+end

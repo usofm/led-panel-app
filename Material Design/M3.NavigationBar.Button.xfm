@@ -1,0 +1,74 @@
+object FrameNavigationBarButton: TFrameNavigationBarButton
+  AlignmentChildren.Direction = Column
+  AlignmentChildren.AlignItems = Center
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 64.000000000000000000
+  Size.Height = 52.000000000000000000
+  Constraints.MaxWidth = 64.000000000000000000
+  Constraints.MaxHeight = 52.000000000000000000
+  Margins.Left = 4.000000000000000000
+  Margins.Right = 4.000000000000000000
+  HitTest = True
+  Height = 52.000000000000000000
+  Width = 64.000000000000000000
+  SavedSizeWidth = 64s
+  SavedSizeHeight = 52s
+  object rActiveIndicator: TfgRectangle
+    Corners.RadiusX = 16.000000000000000000
+    Corners.RadiusY = 16.000000000000000000
+    Fill.Color = claNull
+    Fill.ColorName = 'Theme Light\Secondary\Container'
+    Stroke.Kind = None
+    Locked = True
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    Size.Width = 64.000000000000000000
+    Size.Height = 32.000000000000000000
+    Constraints.MinHeight = 32.000000000000000000
+    Constraints.MaxHeight = 32.000000000000000000
+    Visible = False
+    SavedSizeWidth = 64s
+    SavedSizeHeight = 32s
+    StrokeColorDefaultName = 'Theme/'
+    FillColorDefaultName = 'Theme/'
+  end
+  object imgIcon: TfgImage
+    TintColor = xFF1D192B
+    TintColorName = 'Theme Light\On Surface\Variant'
+    PositionMode = Relative
+    Position.X = 20.000000000000000000
+    Position.Y = 4.000000000000000000
+    RelativePosition.Left = 136.000000000000000000
+    RelativePosition.Top = 96.000000000000000000
+    Size.Width = 24.000000000000000000
+    Size.Height = 24.000000000000000000
+    Constraints.MinWidth = 24.000000000000000000
+    Constraints.MaxWidth = 24.000000000000000000
+    Constraints.MinHeight = 24.000000000000000000
+    Constraints.MaxHeight = 24.000000000000000000
+    Margins.Top = 4.000000000000000000
+    Margins.Bottom = 4.000000000000000000
+    SavedSizeWidth = 24s
+    SavedSizeHeight = 24s
+  end
+  object lLabel: TfgLabel
+    Text = 'Label'
+    Color = claNull
+    ColorName = 'Theme Light\On Surface\Variant'
+    Font.Family = 'Roboto'
+    Font.Size = 12.000000000000000000
+    Font.Default = [Style]
+    HorzAlign = Center
+    PositionMode = Relative
+    Position.Y = 36.000000000000000000
+    RelativePosition.Left = -16.000000000000000000
+    RelativePosition.Top = 16.000000000000000000
+    Size.Width = 64.000000000000000000
+    Size.Height = 16.000000000000000000
+    Margins.Top = 4.000000000000000000
+    SavedSizeWidth = 64s
+    SavedSizeHeight = 16s
+    ColorDefaultName = 'Theme\Text\Text'
+  end
+end

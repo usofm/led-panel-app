@@ -1,0 +1,24 @@
+{
+    "width": 24.0,
+    "height": 24.0,
+    "viewportWidth": 24.0,
+    "viewportHeight": 24.0,
+    "viewportX": 0.0,
+    "viewportY": 0.0,
+    "commands": [
+        {
+            "command": 1
+        },
+        {
+            "command": 5,
+            "fillColor": "#010101"
+        },
+        {
+            "command": 0,
+            "path": "M20 12l-1.41-1.41L13 16.17V4h-2v12.17l-5.58-5.59L4 12l8 8 8-8z"
+        },
+        {
+            "command": 2
+        }
+    ]
+}

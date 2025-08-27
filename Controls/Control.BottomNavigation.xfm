@@ -1,0 +1,210 @@
+inherited FrameBottomNavigation: TFrameBottomNavigation
+  AlignmentChildren.JustifyContent = SpaceAround
+  AlignmentChildren.AlignItems = FlexStart
+  Size.Width = 374.000000000000000000
+  Width = 374.000000000000000000
+  SavedSizeWidth = 374s
+  SavedSizeHeight = 80s
+  inherited rBackground: TfgRectangle
+    Size.Width = 374.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    StrokeColorDefaultName = 'Theme/'
+    FillColorDefaultName = 'Theme/'
+  end
+  inline btnHome: TFrameNavigationBarButton
+    AlignmentChildren.Direction = Column
+    AlignmentChildren.AlignItems = Center
+    PositionMode = Relative
+    Position.X = 5.400000095367432000
+    Position.Y = 12.000000000000000000
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    Size.Width = 64.000000000000000000
+    Size.Height = 52.000000000000000000
+    Constraints.MaxWidth = 64.000000000000000000
+    Constraints.MaxHeight = 52.000000000000000000
+    Margins.Left = 4.000000000000000000
+    Margins.Right = 4.000000000000000000
+    HitTest = True
+    Height = 52.000000000000000000
+    Width = 64.000000000000000000
+    OnTap = btnItemTap
+    SavedSizeWidth = 64s
+    SavedSizeHeight = 52s
+    inherited rActiveIndicator: TfgRectangle
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 32s
+      StrokeColorDefaultName = 'Theme/'
+      FillColorDefaultName = 'Theme/'
+    end
+    inherited imgIcon: TfgImage
+      ImageName = 'NavigationBar\Home'
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    inherited lLabel: TfgLabel
+      Text = 'Home'
+      Font.Default = [Family, Style]
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+  inline btnEffects: TFrameNavigationBarButton
+    Tag = 1
+    AlignmentChildren.Direction = Column
+    AlignmentChildren.AlignItems = Center
+    PositionMode = Relative
+    Position.X = 80.200004577636720000
+    Position.Y = 12.000000000000000000
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    Size.Width = 64.000000000000000000
+    Size.Height = 52.000000000000000000
+    Constraints.MaxWidth = 64.000000000000000000
+    Constraints.MaxHeight = 52.000000000000000000
+    Margins.Left = 4.000000000000000000
+    Margins.Right = 4.000000000000000000
+    HitTest = True
+    Height = 52.000000000000000000
+    Width = 64.000007629394530000
+    OnTap = btnItemTap
+    SavedSizeWidth = 64s
+    SavedSizeHeight = 52s
+    inherited rActiveIndicator: TfgRectangle
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 32s
+      StrokeColorDefaultName = 'Theme/'
+      FillColorDefaultName = 'Theme/'
+    end
+    inherited imgIcon: TfgImage
+      ImageName = 'NavigationBar\Effects'
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    inherited lLabel: TfgLabel
+      Text = 'Effects'
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+  inline btnGames: TFrameNavigationBarButton
+    Tag = 2
+    AlignmentChildren.Direction = Column
+    AlignmentChildren.AlignItems = Center
+    PositionMode = Relative
+    Position.X = 155.000000000000000000
+    Position.Y = 12.000000000000000000
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    Size.Width = 64.000000000000000000
+    Size.Height = 52.000000000000000000
+    Constraints.MaxWidth = 64.000000000000000000
+    Constraints.MaxHeight = 52.000000000000000000
+    Margins.Left = 4.000000000000000000
+    Margins.Right = 4.000000000000000000
+    HitTest = True
+    Height = 52.000000000000000000
+    Width = 64.000000000000000000
+    OnTap = btnItemTap
+    SavedSizeWidth = 64s
+    SavedSizeHeight = 52s
+    inherited rActiveIndicator: TfgRectangle
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 32s
+      StrokeColorDefaultName = 'Theme/'
+      FillColorDefaultName = 'Theme/'
+    end
+    inherited imgIcon: TfgImage
+      ImageName = 'NavigationBar\Games'
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    inherited lLabel: TfgLabel
+      Text = 'Games'
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+  inline btnPaint: TFrameNavigationBarButton
+    Tag = 3
+    AlignmentChildren.Direction = Column
+    AlignmentChildren.AlignItems = Center
+    PositionMode = Relative
+    Position.X = 229.800003051757800000
+    Position.Y = 12.000000000000000000
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    Size.Width = 64.000000000000000000
+    Size.Height = 52.000000000000000000
+    Constraints.MaxWidth = 64.000000000000000000
+    Constraints.MaxHeight = 52.000000000000000000
+    Margins.Left = 4.000000000000000000
+    Margins.Right = 4.000000000000000000
+    HitTest = True
+    Height = 52.000000000000000000
+    Width = 63.999984741210940000
+    OnTap = btnItemTap
+    SavedSizeWidth = 64s
+    SavedSizeHeight = 52s
+    inherited rActiveIndicator: TfgRectangle
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 32s
+      StrokeColorDefaultName = 'Theme/'
+      FillColorDefaultName = 'Theme/'
+    end
+    inherited imgIcon: TfgImage
+      ImageName = 'NavigationBar\Palette'
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    inherited lLabel: TfgLabel
+      Text = 'Paint'
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+  inline btnSettings: TFrameNavigationBarButton
+    Tag = 4
+    AlignmentChildren.Direction = Column
+    AlignmentChildren.AlignItems = Center
+    PositionMode = Relative
+    Position.X = 304.600006103515600000
+    Position.Y = 12.000000000000000000
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    Size.Width = 64.000000000000000000
+    Size.Height = 52.000000000000000000
+    Constraints.MaxWidth = 64.000000000000000000
+    Constraints.MaxHeight = 52.000000000000000000
+    Margins.Left = 4.000000000000000000
+    Margins.Right = 4.000000000000000000
+    HitTest = True
+    Height = 52.000000000000000000
+    Width = 64.000000000000000000
+    OnTap = btnItemTap
+    SavedSizeWidth = 64s
+    SavedSizeHeight = 52s
+    inherited rActiveIndicator: TfgRectangle
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 32s
+      StrokeColorDefaultName = 'Theme/'
+      FillColorDefaultName = 'Theme/'
+    end
+    inherited imgIcon: TfgImage
+      ImageName = 'NavigationBar\Settings'
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    inherited lLabel: TfgLabel
+      Text = 'Settings'
+      SavedSizeWidth = 64s
+      SavedSizeHeight = 16s
+      ColorDefaultName = 'Theme\Text\Text'
+    end
+  end
+end

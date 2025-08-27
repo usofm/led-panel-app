@@ -1,0 +1,75 @@
+inherited WidgetBrightness: TWidgetBrightness
+  Size.Width = 325.000000000000000000
+  Size.Height = 64.000000000000000000
+  Constraints.MinHeight = 64.000000000000000000
+  Constraints.MaxHeight = 64.000000000000000000
+  Height = 64.000000000000000000
+  Width = 325.000000000000000000
+  SavedSizeWidth = 325s
+  SavedSizeHeight = 64s
+  inherited cpBorder: TfgCardPanel
+    Size.Width = 309.000000000000000000
+    Size.Height = 48.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    object btnPower: TfgButton
+      Kind = Contained
+      Appearance.ContentPadding.Left = 8.000000000000000000
+      Appearance.ContentPadding.Right = 8.000000000000000000
+      Appearance.Icon.Location = Center
+      Appearance.Icon.ColorName = 'Theme Light\Primary'
+      Appearance.Border.CornerRadius = 16.000000000000000000
+      Appearance.Background.FillColorName = 'Theme Light\On Primary'
+      IconName = 'Controls\Power'
+      PositionMode = Relative
+      Position.X = 8.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 24.000000000000000000
+      RelativePosition.Top = 56.000000000000000000
+      Size.Width = 32.000000000000000000
+      Size.Height = 32.000000000000000000
+      Margins.Right = 16.000000000000000000
+      OnTap = btnPowerTap
+      SavedSizeWidth = 32s
+      SavedSizeHeight = 36s
+    end
+    inline tbBrigthness: TFrameBrigthnessTrackbar
+      Alignment.FlexGrow = 1.000000000000000000
+      PositionMode = Relative
+      Position.X = 56.000000000000000000
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 245.000000000000000000
+      Size.Height = 32.000000000000000000
+      Constraints.MaxHeight = 32.000000000000000000
+      Height = 32.000000000000000000
+      Width = 245.000000000000000000
+      SavedSizeWidth = 320s
+      SavedSizeHeight = 32s
+      inherited rBackground: TfgRectangle
+        Fill.ColorName = 'Theme Light\Primary\Container'
+        Size.Width = 245.000000000000000000
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+        StrokeColorDefaultName = 'Theme/'
+        FillColorDefaultName = 'Theme/'
+      end
+      inherited lTrack: TfgLayout
+        SavedSizeWidth = 129s
+        SavedSizeHeight = 50s
+        inherited rThumb: TfgRectangle
+          Locked = True
+          SavedSizeWidth = 73s
+          SavedSizeHeight = 50s
+          StrokeColorDefaultName = 'Theme/'
+          FillColorDefaultName = 'Theme/'
+        end
+        inherited imgIcon: TfgImage
+          SavedSizeWidth = 24s
+          SavedSizeHeight = 32s
+        end
+      end
+    end
+  end
+end

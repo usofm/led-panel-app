@@ -1,0 +1,113 @@
+object FragmentEffects: TFragmentEffects
+  AlignmentChildren.Direction = Column
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 317.000000000000000000
+  Size.Height = 447.000000000000000000
+  Height = 447.000000000000000000
+  Width = 317.000000000000000000
+  SavedSizeWidth = 317s
+  SavedSizeHeight = 447s
+  object lHeader: TfgLayout
+    Padding.Top = 8.000000000000000000
+    Padding.Bottom = 8.000000000000000000
+    Alignment.FlexBasis = 50.000000000000000000
+    PositionMode = Relative
+    RelativePosition.Left = 136.000000000000000000
+    RelativePosition.Top = 264.000000000000000000
+    Size.Width = 317.000000000000000000
+    Size.Height = 50.000000000000000000
+    SavedSizeWidth = 317s
+    SavedSizeHeight = 50s
+    inline FrameCategories: TFrameChips
+      Alignment.FlexGrow = 1.000000000000000000
+      PositionMode = Relative
+      Position.Y = 8.000000000000000000
+      RelativePosition.Left = 0.000000000000000000
+      RelativePosition.Top = 0.000000000000000000
+      Size.Width = 317.000000000000000000
+      Size.Height = 32.000000000000000000
+      Constraints.MinHeight = 32.000000000000000000
+      Constraints.MaxHeight = 32.000000000000000000
+      Height = 32.000000000000000000
+      Width = 317.000000000000000000
+      SavedSizeWidth = 320s
+      SavedSizeHeight = 32s
+      inherited sbChips: TfgHorizontalScrollBox
+        Size.Width = 317.000000000000000000
+        SavedSizeWidth = 50s
+        SavedSizeHeight = 50s
+      end
+    end
+  end
+  object cvEffects: TfgCollectionView
+    ColumnsCount = 3
+    OnGetItemCount = cvEffectsGetItemCount
+    OnGetItemId = cvEffectsGetItemId
+    OnBindItem = cvEffectsBindItem
+    OnTapItem = cvEffectsTapItem
+    Alignment.FlexGrow = 1.000000000000000000
+    PositionMode = Relative
+    Position.Y = 50.000000000000000000
+    RelativePosition.Left = 64.000000000000000000
+    RelativePosition.Top = 88.000000000000000000
+    Size.Width = 317.000000000000000000
+    Size.Height = 397.000000000000000000
+    OnResized = cvEffectsResized
+    SavedSizeWidth = 317s
+    SavedSizeHeight = 0s
+    object cvEffects_Styles: TfgCollectionViewStyles
+      SavedSizeWidth = 317s
+      SavedSizeHeight = 0s
+      object cvEffects_Style1: TfgCollectionViewStyle
+        StyleName = 'Preview'
+        AlignmentChildren.Direction = Column
+        Padding.Left = 8.000000000000000000
+        Padding.Top = 8.000000000000000000
+        Padding.Right = 8.000000000000000000
+        Padding.Bottom = 8.000000000000000000
+        Size.Width = 105.666664123535200000
+        Size.Height = 128.000000000000000000
+        HitTest = False
+        OnResized = cvEffects_Style1Resized
+        SavedSizeWidth = 105.666664123535s
+        SavedSizeHeight = 128s
+        object fgImage1: TfgImage
+          DefaultImageName = 'Effects\Image 102'
+          ImageMode = AspectFill
+          MaskImageName = 'Mask'
+          MaskMode = AspectFill
+          Alignment.FlexGrow = 1.000000000000000000
+          LookupName = 'preview'
+          PositionMode = Relative
+          Position.X = 8.000000000000000000
+          Position.Y = 8.000000000000000000
+          RelativePosition.Left = 32.000000000000000000
+          RelativePosition.Top = 32.000000000000000000
+          Size.Width = 89.666664123535160000
+          Size.Height = 90.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+        end
+        object fgLabel1: TfgLabel
+          Text = 'Effect Name'
+          ColorName = 'Theme Light\On Surface'
+          HorzAlign = Center
+          VertAlign = Top
+          LookupName = 'title'
+          PositionMode = Relative
+          Position.X = 8.000000000000000000
+          Position.Y = 102.000000000000000000
+          RelativePosition.Left = 16.000000000000000000
+          RelativePosition.Top = 32.000000000000000000
+          Size.Width = 89.666664123535160000
+          Size.Height = 18.000000000000000000
+          Margins.Top = 4.000000000000000000
+          SavedSizeWidth = 82s
+          SavedSizeHeight = 18s
+          ColorDefaultName = 'Theme\Text\Text'
+        end
+      end
+    end
+  end
+end

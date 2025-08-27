@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:forum.fgx-native.com)",
+      "Read(/C:\\apps_delphi\\fgx native\\site articles/**)",
+      "Read(/C:\\apps_delphi\\fgx native\\site articles/**)",
+      "Read(/C:\\apps_delphi\\fgx native\\site articles/**)",
+      "Read(/C:\\apps_delphi\\fgx native\\habit-builder/**)",
+      "Read(/C:\\apps_delphi\\fgx native\\habit-builder/**)",
+      "Read(/C:\\apps_delphi\\fgx native\\habit-builder/**)",
+      "Read(/C:\\apps_delphi\\fgx native\\habit-builder\\Screens\\Homepage/**)",
+      "Read(/C:\\apps_delphi\\fgx native\\habit-builder/**)",
+      "Read(/C:\\apps_delphi\\fgx native\\habit-builder\\Frames/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

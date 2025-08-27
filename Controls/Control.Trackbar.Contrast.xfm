@@ -1,0 +1,25 @@
+inherited FrameTrackbarContrast: TFrameTrackbarContrast
+  SavedSizeWidth = 320s
+  SavedSizeHeight = 32s
+  inherited rBackground: TfgRectangle
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    StrokeColorDefaultName = 'Theme/'
+    FillColorDefaultName = 'Theme/'
+  end
+  inherited lTrack: TfgLayout
+    SavedSizeWidth = 129s
+    SavedSizeHeight = 50s
+    inherited rThumb: TfgRectangle
+      SavedSizeWidth = 73s
+      SavedSizeHeight = 50s
+      StrokeColorDefaultName = 'Theme/'
+      FillColorDefaultName = 'Theme/'
+    end
+    inherited imgIcon: TfgImage
+      ImageName = 'Controls\Contrast'
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 32s
+    end
+  end
+end

@@ -1,0 +1,156 @@
+inherited DialogEffectSettings: TDialogEffectSettings
+  OnSafeAreaChanged = fgFormSafeAreaChanged
+  Size.Width = 360.000000000000000000
+  Size.Height = 640.000000000000000000
+  SavedSizeWidth = 360s
+  SavedSizeHeight = 640s
+  inherited lHeader: TfgLayout
+    Size.Width = 360.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 56s
+    inherited btnClose: TfgButton
+      SavedSizeWidth = 24s
+      SavedSizeHeight = 24s
+    end
+    inherited lTitle: TfgLabel
+      Text = 'Effect Name'
+      Size.Width = 213.000000000000000000
+      SavedSizeWidth = 82s
+      SavedSizeHeight = 23s
+      ColorDefaultName = 'Theme Dark\Text\Text'
+    end
+    inherited btnApply: TfgButton
+      Position.X = 269.000000000000000000
+      SavedSizeWidth = 75s
+      SavedSizeHeight = 40s
+    end
+  end
+  inherited lContent: TfgLayout
+    Size.Width = 360.000000000000000000
+    Size.Height = 560.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    object fgLayout1: TfgLayout
+      PositionMode = Relative
+      Position.X = 24.000000000000000000
+      Position.Y = 40.000000000000000000
+      RelativePosition.Left = 16.000000000000000000
+      RelativePosition.Top = 200.000000000000000000
+      Size.Width = 312.000000000000000000
+      Size.Height = 33.000000000000000000
+      Margins.Top = 16.000000000000000000
+      SavedSizeWidth = 305s
+      SavedSizeHeight = 33s
+      object fgLabel1: TfgLabel
+        Text = 'Contrast'
+        ColorName = 'Theme Dark\On Surface'
+        PositionMode = Relative
+        RelativePosition.Left = 40.000000000000000000
+        RelativePosition.Top = 168.000000000000000000
+        Size.Width = 82.000000000000000000
+        Size.Height = 33.000000000000000000
+        SavedSizeWidth = 82s
+        SavedSizeHeight = 23s
+        ColorDefaultName = 'Theme Dark\Text\Text'
+      end
+      inline FrameTrackbarContrast1: TFrameTrackbarContrast
+        Alignment.FlexGrow = 1.000000000000000000
+        PositionMode = Relative
+        Position.X = 82.000000000000000000
+        RelativePosition.Left = 0.000000000000000000
+        RelativePosition.Top = 0.000000000000000000
+        Size.Width = 230.000000000000000000
+        Size.Height = 32.000000000000000000
+        Constraints.MaxHeight = 32.000000000000000000
+        Height = 32.000000000000000000
+        Width = 230.000000000000000000
+        SavedSizeWidth = 320s
+        SavedSizeHeight = 32s
+        inherited rBackground: TfgRectangle
+          Size.Width = 230.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          StrokeColorDefaultName = 'Theme Dark/'
+          FillColorDefaultName = 'Theme Dark/'
+        end
+        inherited lTrack: TfgLayout
+          SavedSizeWidth = 129s
+          SavedSizeHeight = 50s
+          inherited rThumb: TfgRectangle
+            Fill.ColorName = 'Theme Dark\Primary'
+            SavedSizeWidth = 73s
+            SavedSizeHeight = 50s
+            StrokeColorDefaultName = 'Theme Dark/'
+            FillColorDefaultName = 'Theme Dark/'
+          end
+          inherited imgIcon: TfgImage
+            TintColorName = 'Theme Dark\On Primary'
+            SavedSizeWidth = 24s
+            SavedSizeHeight = 32s
+          end
+        end
+      end
+    end
+    object fgLayout2: TfgLayout
+      PositionMode = Relative
+      Position.X = 24.000000000000000000
+      Position.Y = 89.000000000000000000
+      RelativePosition.Left = 16.000000000000000000
+      RelativePosition.Top = 200.000000000000000000
+      Size.Width = 312.000000000000000000
+      Size.Height = 33.000000000000000000
+      Margins.Top = 16.000000000000000000
+      SavedSizeWidth = 304s
+      SavedSizeHeight = 33s
+      object fgLabel2: TfgLabel
+        Text = 'Speed'
+        ColorName = 'Theme Dark\On Surface'
+        PositionMode = Relative
+        RelativePosition.Left = 40.000000000000000000
+        RelativePosition.Top = 168.000000000000000000
+        Size.Width = 82.000000000000000000
+        Size.Height = 33.000000000000000000
+        SavedSizeWidth = 82s
+        SavedSizeHeight = 23s
+        ColorDefaultName = 'Theme Dark\Text\Text'
+      end
+      inline FrameTrackbarSpeed1: TFrameTrackbarSpeed
+        Alignment.FlexGrow = 1.000000000000000000
+        PositionMode = Relative
+        Position.X = 82.000000000000000000
+        RelativePosition.Left = 0.000000000000000000
+        RelativePosition.Top = 0.000000000000000000
+        Size.Width = 230.000000000000000000
+        Size.Height = 32.000000000000000000
+        Constraints.MaxHeight = 32.000000000000000000
+        Height = 32.000000000000000000
+        Width = 230.000000000000000000
+        SavedSizeWidth = 320s
+        SavedSizeHeight = 32s
+        inherited rBackground: TfgRectangle
+          Size.Width = 230.000000000000000000
+          SavedSizeWidth = 50s
+          SavedSizeHeight = 50s
+          StrokeColorDefaultName = 'Theme Dark/'
+          FillColorDefaultName = 'Theme Dark/'
+        end
+        inherited lTrack: TfgLayout
+          SavedSizeWidth = 129s
+          SavedSizeHeight = 50s
+          inherited rThumb: TfgRectangle
+            Fill.ColorName = 'Theme Dark\Primary'
+            SavedSizeWidth = 73s
+            SavedSizeHeight = 50s
+            StrokeColorDefaultName = 'Theme Dark/'
+            FillColorDefaultName = 'Theme Dark/'
+          end
+          inherited imgIcon: TfgImage
+            TintColorName = 'Theme Dark\On Primary'
+            SavedSizeWidth = 24s
+            SavedSizeHeight = 32s
+          end
+        end
+      end
+    end
+  end
+end

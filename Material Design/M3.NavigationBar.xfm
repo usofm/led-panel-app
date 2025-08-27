@@ -1,0 +1,33 @@
+object FrameNavigationBar: TFrameNavigationBar
+  Padding.Top = 12.000000000000000000
+  Padding.Bottom = 16.000000000000000000
+  RelativePosition.Left = 0.000000000000000000
+  RelativePosition.Top = 0.000000000000000000
+  Size.Width = 320.000000000000000000
+  Size.Height = 80.000000000000000000
+  Constraints.MinHeight = 80.000000000000000000
+  Constraints.MaxHeight = 80.000000000000000000
+  Height = 80.000000000000000000
+  Width = 320.000000000000000000
+  SavedSizeWidth = 320s
+  SavedSizeHeight = 80s
+  object rBackground: TfgRectangle
+    Corners.Corners = [TopLeft, TopRight]
+    Corners.RadiusX = 24.000000000000000000
+    Corners.RadiusY = 24.000000000000000000
+    Fill.ColorName = 'Theme Light\Surface\Container'
+    Stroke.Kind = None
+    Locked = True
+    RelativePosition.DefinedValues = [Left, Top, Right, Bottom]
+    RelativePosition.Left = 0.000000000000000000
+    RelativePosition.Top = 0.000000000000000000
+    RelativePosition.Right = 0.000000000000000000
+    RelativePosition.Bottom = 0.000000000000000000
+    Size.Width = 320.000000000000000000
+    Size.Height = 80.000000000000000000
+    SavedSizeWidth = 50s
+    SavedSizeHeight = 50s
+    StrokeColorDefaultName = 'Theme/'
+    FillColorDefaultName = 'Theme/'
+  end
+end
